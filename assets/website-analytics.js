@@ -38,13 +38,14 @@
       }
     });
   };
+  function tag() { window.dataLayer.push(arguments); }
   let loaded = false;
   const start = () => {
-    if (settingsOnly || loaded) return;
+    if (settingsOnly) return;
     window[disabledKey] = false;
+    if (loaded) return;
     loaded = true;
     window.dataLayer = window.dataLayer || [];
-    function tag() { window.dataLayer.push(arguments); }
     tag("consent", "default", {
       analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied"
     });
@@ -79,15 +80,15 @@
   panel.querySelector("[data-decline]").addEventListener("click", () => {
     set("decline");
     window[disabledKey] = true;
-    if (loaded) window.dataLayer.push(["consent", "update", { analytics_storage: "denied" }]);
+    if (loaded) tag("consent", "update", { analytics_storage: "denied" });
     clear();
     panel.hidden = true;
     control.focus();
   });
   panel.querySelector("[data-allow]").addEventListener("click", () => {
     set("allow");
-    if (loaded) window.dataLayer.push(["consent", "update", { analytics_storage: "granted" }]);
     start();
+    if (loaded) tag("consent", "update", { analytics_storage: "granted" });
     panel.hidden = true;
     control.focus();
   });
