@@ -1,376 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <link rel="icon" href="/favicon.ico" />
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — Hacker Sim: Cyber Ops</title>
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link
-    href="https://fonts.googleapis.com/icon?family=Material+Icons"
-    rel="stylesheet"
-  />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/assets/site-chrome.css" />
-  <script src="/assets/site-chrome.js" defer></script>
-  <link rel="canonical" href="https://jobee.dev/hackersim/privacy.html" />
-  <meta name="description" content="How Hacker Sim: Cyber Ops handles analytics, diagnostics, purchases, and your data." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://jobee.dev/hackersim/privacy.html" />
-  <meta property="og:title" content="Privacy Policy — Hacker Sim: Cyber Ops" />
-  <meta property="og:description" content="How Hacker Sim: Cyber Ops handles analytics, diagnostics, purchases, and your data." />
-  <meta property="og:image" content="https://og-screenshot.jobee-dev.workers.dev/hackersim" />
-  <style>
-    :root {
-      --bg: #000;
-      --fg: #d1d5db;
-      --accent: #00ff55;
-      --accent-soft: rgba(0, 255, 85, 0.12);
-      --panel-bg: rgba(255,255,255,0.04);
-      --hs-accent: #00e5ff;
-      --hs-accent-2: #ff00e5;
-      --hs-accent-soft: rgba(0,229,255,0.12);
-      color-scheme: light dark;
-    }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: "IBM Plex Mono", monospace;
-      line-height: 1.6;
-      margin: 0; padding: 0;
-      background: var(--bg);
-      color: var(--fg);
-      overflow-x: hidden;
-    }
-    .container { max-width: 880px; margin: 0 auto; padding: 24px; }
-    h1 { font-size: 2rem; margin: 0 0 8px; }
-    h2 { font-size: 1.4rem; margin: 32px 0 10px; font-weight: 700; line-height: 1.35; border-bottom: 1px solid rgba(0,229,255,0.25); padding-bottom: 6px; }
-    h3 { font-size: 1.2rem; margin: 20px 0 8px; font-weight: 600; line-height: 1.4; }
-    p { margin: 12px 0; }
-    ul { margin: 10px 0 16px 24px; list-style: disc outside; }
-    li { margin: 6px 0; }
-    hr.section { margin: 28px 0; border: 0; height: 1px; background: rgba(255,255,255,0.08); }
-    .meta { color: #9aa3af; font-size: 0.9rem; }
-    .card { background: rgba(127,127,127,0.06); border: 1px solid rgba(127,127,127,0.2); border-radius: 10px; padding: 16px; }
-    a { color: var(--hs-accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 0.95em; }
-    .code { font-family: "IBM Plex Mono", monospace; }
-    .glow { color: var(--hs-accent); text-shadow: 0 0 8px var(--hs-accent), 0 0 16px var(--hs-accent-2); }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
 
-    /* Background effects */
-    #matrix { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 0; opacity: 0.22; pointer-events: none; }
-    .grid-overlay { position: fixed; inset: 0; background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; z-index: 0; }
-    .scanlines:before { content: ""; position: fixed; inset: 0; background: repeating-linear-gradient(to bottom, rgba(255,255,255,0.03), rgba(255,255,255,0.03) 1px, transparent 2px, transparent 4px); mix-blend-mode: overlay; pointer-events: none; z-index: 1; }
+    <title>Privacy Policy | Hacker Sim: Cyber Ops — Jobee Developments Ltd</title>
+    <meta
+      name="description"
+      content="How Hacker Sim: Cyber Ops handles analytics, diagnostics, advertising, purchases, and your data."
+    />
+    <link rel="canonical" href="https://jobee.dev/hackersim/privacy.html" />
 
-    /* Panels */
-    .panel { background: var(--panel-bg); border: 1px solid rgba(255,255,255,0.08); border-radius: 0.75rem; padding: 1.25rem; }
-    .badge { display: inline-block; padding: 2px 8px; border-radius: 9999px; font-size: 12px; }
-    .badge.cyan { background: rgba(0,229,255,0.12); color: var(--hs-accent); border: 1px solid rgba(0,229,255,0.25); }
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
 
-    /* Terminal window card */
-    .terminal { background: rgba(10,10,10,0.8); border: 1px solid rgba(255,255,255,0.08); border-radius: 0.75rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.4); margin: 16px 0; }
-    .terminal .titlebar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; background: rgba(255,255,255,0.04); border-bottom: 1px solid rgba(255,255,255,0.06); }
-    .dot { width: 10px; height: 10px; border-radius: 9999px; }
-    .dot.red { background: #ff5f56; }
-    .dot.yellow { background: #ffbd2e; }
-    .dot.green { background: #27c93f; }
-    .terminal .body { padding: 14px; }
-
-    @media (max-width: 768px) {
-      .desktop-nav { display: none; }
-      .mobile-nav { display: block; }
-    }
-    @media (min-width: 769px) {
-      .desktop-nav { display: flex; }
-      .mobile-nav { display: none; }
-    }
-  </style>
-</head>
-<body class="scanlines" data-site-page="hackersim-privacy">
-  <canvas id="matrix"></canvas>
-  <div class="grid-overlay"></div>
-
-  <div data-site-header></div>
-
-  <header class="relative z-10 flex flex-col items-center justify-center text-center p-6 pt-28 pb-6">
-    <h1 class="text-4xl sm:text-6xl font-extrabold mb-2 hs-glow tracking-tight">PRIVACY POLICY</h1>
-    <p class="code text-sm opacity-80">
-      For the app “Hacker Sim: Cyber Ops” • Effective date: <strong>2026-08-23</strong>
-    </p>
-    <div class="mt-4">
-      <span class="badge cyan">Transparency</span>
-      <span class="badge cyan">Security</span>
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
     </div>
-  </header>
-  <main class="container relative z-10">
-    <p class="opacity-90">
-      <strong>Previous version:</strong> 2026-06-03 (this version supersedes it and clarifies how App Tracking Transparency affects advertising and measurement.)
-    </p>
-    <p class="opacity-90">
-      <strong>Provided by:</strong> Jobee Developments Ltd. ("we", "us", "our")
-    </p>
-    <p class="opacity-90">
-      <strong>Contact:</strong>
-    </p>
-    <ul>
-      <li>Email: <a href="mailto:support@jobee.dev">support@jobee.dev</a></li>
-      <li>Support: <a href="https://jobee.dev/support" target="_blank" rel="noopener">https://jobee.dev/support</a></li>
-    </ul>
 
-    <hr class="section"/>
-    <h2>1. Overview</h2>
-    <p>
-      Hacker Sim: Cyber Ops (the "App") is a single‑player idle/progression game. We keep your game progress on your device and collect only the data described below to operate, improve, and monetize the App.
-    </p>
-    <p>
-      Unlike earlier versions, the App now displays advertising provided by Google AdMob, and — with your permission — uses an advertising identifier to show ads that are more relevant to you. This policy explains exactly what that means and how you can control it.
-    </p>
-    <p>
-      We do <strong>not</strong> collect your name, email address, phone number, contacts, photos, precise location, microphone, camera, health, or calendar data. We do <strong>not</strong> operate a cloud‑save or user‑account system; your progress is stored locally on your device.
-    </p>
+    <main>
+      <header class="page-hero page-hero--white">
+        <div class="wrap prose-wrap" style="margin-inline: 0;">
+          <p class="hero-meta">
+            <a href="/hackersim/index.html" style="text-decoration: underline; text-underline-offset: 3px;">← HackerSim</a>
+            &nbsp;·&nbsp; Legal
+          </p>
+          <h1 class="page-hero__title">Privacy Policy</h1>
+          <div class="article-meta">
+            <span>Hacker Sim: Cyber Ops</span>
+            <span>Effective Date: 2026-08-23</span>
+          </div>
+        </div>
+      </header>
 
-    <hr class="section"/>
-    <h2>2. Data We Collect</h2>
-    <div class="overflow-x-auto my-6 border border-neutral-800 rounded-lg">
-      <table class="min-w-full divide-y divide-neutral-800 text-sm">
-        <thead class="bg-neutral-900 bg-opacity-50">
-          <tr>
-            <th scope="col" class="px-4 py-3 text-left font-bold text-neutral-300">Data</th>
-            <th scope="col" class="px-4 py-3 text-left font-bold text-neutral-300">Collected by</th>
-            <th scope="col" class="px-4 py-3 text-left font-bold text-neutral-300">Purpose</th>
-            <th scope="col" class="px-4 py-3 text-center font-bold text-neutral-300">Used to track you?</th>
-          </tr>
-        </thead>
-        <tbody class="divide-y divide-neutral-900 bg-black bg-opacity-30">
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">App usage &amp; interaction events (screens viewed, sessions, in‑game actions)</td>
-            <td class="px-4 py-3 text-neutral-400">Firebase Analytics, Google AdMob</td>
-            <td class="px-4 py-3 text-neutral-400">Improve the App; measure and serve ads</td>
-            <td class="px-4 py-3 text-center"><span class="text-rose-500 font-bold">Yes</span> <span class="text-neutral-500 text-xs">(advertising portion)</span></td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Crash reports, performance &amp; diagnostic data (stack traces, device model, OS version, minimal game‑state snapshots)</td>
-            <td class="px-4 py-3 text-neutral-400">Firebase Crashlytics</td>
-            <td class="px-4 py-3 text-neutral-400">Diagnose and fix stability issues</td>
-            <td class="px-4 py-3 text-center text-emerald-500 font-bold">No</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Advertising identifier (IDFA on iOS / Advertising ID on Android)</td>
-            <td class="px-4 py-3 text-neutral-400">Google AdMob</td>
-            <td class="px-4 py-3 text-neutral-400">Serve and measure ads; frequency capping; (with consent) personalization</td>
-            <td class="px-4 py-3 text-center text-rose-500 font-bold">Yes</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Advertising data (ads requested, shown, clicked)</td>
-            <td class="px-4 py-3 text-neutral-400">Google AdMob</td>
-            <td class="px-4 py-3 text-neutral-400">Serve and measure ads</td>
-            <td class="px-4 py-3 text-center text-rose-500 font-bold">Yes</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Approximate (coarse) location derived from IP address</td>
-            <td class="px-4 py-3 text-neutral-400">Google AdMob, Firebase</td>
-            <td class="px-4 py-3 text-neutral-400">Regional ad relevance; fraud prevention; analytics</td>
-            <td class="px-4 py-3 text-center"><span class="text-rose-500 font-bold">Yes</span> <span class="text-neutral-500 text-xs">(advertising portion)</span></td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Pseudonymous app/installation identifier and app‑generated user ID</td>
-            <td class="px-4 py-3 text-neutral-400">Firebase, RevenueCat</td>
-            <td class="px-4 py-3 text-neutral-400">Analytics; link a purchase/subscription to your install</td>
-            <td class="px-4 py-3 text-center text-emerald-500 font-bold">No</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Purchase and subscription history (which products you bought; transaction status)</td>
-            <td class="px-4 py-3 text-neutral-400">RevenueCat, Apple StoreKit</td>
-            <td class="px-4 py-3 text-neutral-400">Deliver and restore purchases; entitlement checks</td>
-            <td class="px-4 py-3 text-center text-emerald-500 font-bold">No</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Push notification token</td>
-            <td class="px-4 py-3 text-neutral-400">Expo / Apple Push, Firebase</td>
-            <td class="px-4 py-3 text-neutral-400">Send gameplay and reward notifications (if you enable them)</td>
-            <td class="px-4 py-3 text-center text-emerald-500 font-bold">No</td>
-          </tr>
-          <tr>
-            <td class="px-4 py-3 font-semibold text-neutral-200">Game Center player identity</td>
-            <td class="px-4 py-3 text-neutral-400">Apple Game Center</td>
-            <td class="px-4 py-3 text-neutral-400">Leaderboards and achievements</td>
-            <td class="px-4 py-3 text-center text-emerald-500 font-bold">No</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p>
-      We do not receive your real name, email, or contacts from Game Center or from Apple's payment system.
-    </p>
+      <section class="band band--white" style="padding-top: 3.5rem;">
+        <div class="wrap">
+          <div class="prose-wrap prose">
+            <p>
+              <strong>Previous version:</strong> 2026-06-03 (this version supersedes it and
+              clarifies how App Tracking Transparency affects advertising and measurement.)
+            </p>
+            <p>
+              <strong>Provided by:</strong> Jobee Developments Ltd ("we", "us", "our")<br />
+              <strong>Email:</strong> <a href="mailto:support@jobee.dev">support@jobee.dev</a><br />
+              <strong>Support:</strong> <a href="/support.html">https://jobee.dev/support.html</a>
+            </p>
 
-    <hr class="section"/>
-    <h2>3. Advertising and Tracking</h2>
-    <p>
-      The App shows ads through <strong>Google AdMob</strong>. AdMob may collect and process your advertising identifier, advertising interactions, device information, and coarse (IP‑based) location to serve and measure ads.
-    </p>
-    <p>
-      <strong>Your choice (App Tracking Transparency).</strong> On iOS, before cross‑company tracking occurs we ask for your permission through Apple's App Tracking Transparency (ATT) prompt.
-    </p>
-    <ul>
-      <li>If you <strong>allow</strong> tracking, ads may be <strong>personalized</strong> using your advertising identifier.</li>
-      <li>If you <strong>decline</strong>, you will still see ads, but the App and AdMob cannot access your advertising identifier (IDFA) or use it to track you across other companies' apps or websites. Ad selection and measurement may still use other data permitted by Apple and will respect your applicable consent and privacy settings; declining ATT by itself does not guarantee contextual‑only ads.</li>
-    </ul>
-    <p>
-      <strong>Consent in the EEA, UK, and Switzerland.</strong> Where required, we present a Google‑certified consent message (Google's User Messaging Platform) before serving ads, so you can grant or refuse consent for advertising and related analytics storage in line with GDPR.
-    </p>
-    <p>
-      <strong>Changing your mind.</strong> You can change these choices at any time:
-    </p>
-    <ul>
-      <li>In the App: <strong>Settings → Privacy → Manage Ad Privacy</strong>.</li>
-      <li>On iOS: <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
-      <li>On Android: <strong>Settings → Google → Ads</strong>.</li>
-    </ul>
-    <p>
-      Google's use of advertising data is governed by Google's own policies:
-    </p>
-    <ul>
-      <li>How Google uses information from sites/apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
-      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
-    </ul>
-    <p>
-      <strong>Operator Pass / ad‑free.</strong> Subscribers to our ad‑free entitlement are not shown ads and are not asked for tracking permission for advertising purposes.
-    </p>
+            <h2>1. Overview</h2>
+            <p>
+              Hacker Sim: Cyber Ops (the "App") is a single-player idle/progression game. We keep
+              your game progress on your device and collect only the data described below to
+              operate, improve, and monetize the App.
+            </p>
+            <p>
+              Unlike earlier versions, the App now displays advertising provided by Google AdMob,
+              and — with your permission — uses an advertising identifier to show ads that are more
+              relevant to you. This policy explains exactly what that means and how you can control
+              it.
+            </p>
+            <p>
+              We do <strong>not</strong> collect your name, email address, phone number, contacts,
+              photos, precise location, microphone, camera, health, or calendar data. We do
+              <strong>not</strong> operate a cloud-save or user-account system; your progress is
+              stored locally on your device.
+            </p>
 
-    <hr class="section"/>
-    <h2>4. How We Use Your Data</h2>
-    <ul>
-      <li>Operate core gameplay and save progress locally.</li>
-      <li>Diagnose crashes and improve performance and features.</li>
-      <li>Serve, cap, measure, and (with consent) personalize advertising.</li>
-      <li>Provide, restore, and validate in‑app purchases and subscriptions.</li>
-      <li>Send notifications you have opted into.</li>
-      <li>Detect and prevent fraud and abuse.</li>
-    </ul>
-    <p>
-      We do not sell your personal data. Sharing is limited to the service providers listed below, acting on our behalf or as independent controllers for advertising.
-    </p>
+            <h2>2. Data We Collect</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Data</th>
+                    <th>Collected by</th>
+                    <th>Purpose</th>
+                    <th>Tracking?</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>App usage &amp; interaction events</strong> (screens viewed, sessions, in-game actions)</td>
+                    <td>Firebase Analytics, Google AdMob</td>
+                    <td>Improve the App; measure and serve ads</td>
+                    <td>Yes (ad portion)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Crash reports, performance &amp; diagnostics</strong> (stack traces, device model, OS version, minimal game-state snapshots)</td>
+                    <td>Firebase Crashlytics</td>
+                    <td>Diagnose and fix stability issues</td>
+                    <td>No</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Advertising identifier</strong> (IDFA on iOS / Advertising ID on Android)</td>
+                    <td>Google AdMob</td>
+                    <td>Serve and measure ads; frequency capping; (with consent) personalization</td>
+                    <td>Yes</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Advertising data</strong> (ads requested, shown, clicked)</td>
+                    <td>Google AdMob</td>
+                    <td>Serve and measure ads</td>
+                    <td>Yes</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Approximate (coarse) location</strong> derived from IP address</td>
+                    <td>Google AdMob, Firebase</td>
+                    <td>Regional ad relevance; fraud prevention; analytics</td>
+                    <td>Yes (ad portion)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pseudonymous app/installation ID</strong> and app-generated user ID</td>
+                    <td>Firebase, RevenueCat</td>
+                    <td>Analytics; link a purchase/subscription to your install</td>
+                    <td>No</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Purchase and subscription history</strong></td>
+                    <td>RevenueCat, Apple StoreKit</td>
+                    <td>Deliver and restore purchases; entitlement checks</td>
+                    <td>No</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Push notification token</strong></td>
+                    <td>Expo / Apple Push, Firebase</td>
+                    <td>Send gameplay and reward notifications (if enabled)</td>
+                    <td>No</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Game Center player identity</strong></td>
+                    <td>Apple Game Center</td>
+                    <td>Leaderboards and achievements</td>
+                    <td>No</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>We do not receive your real name, email, or contacts from Game Center or from Apple's payment system.</p>
 
-    <hr class="section"/>
-    <h2>5. Legal Bases (EEA / UK GDPR)</h2>
-    <ul>
-      <li><strong>Consent</strong> — personalized advertising and, where applicable, analytics and the use of advertising identifiers.</li>
-      <li><strong>Legitimate interests</strong> — non‑personalized advertising, crash diagnostics, security, and basic product analytics.</li>
-      <li><strong>Contract</strong> — processing purchases and delivering subscription entitlements.</li>
-    </ul>
-    <p>
-      You may withdraw consent at any time as described in Section 3.
-    </p>
+            <h2>3. Advertising and Tracking</h2>
+            <p>
+              The App shows ads through <strong>Google AdMob</strong>. AdMob may collect and
+              process your advertising identifier, advertising interactions, device information, and
+              coarse (IP-based) location to serve and measure ads.
+            </p>
+            <p>
+              <strong>Your choice (App Tracking Transparency).</strong> On iOS, before cross-company
+              tracking occurs we ask for your permission through Apple's App Tracking Transparency
+              (ATT) prompt.
+            </p>
+            <ul>
+              <li>If you <strong>allow</strong> tracking, ads may be <strong>personalized</strong> using your advertising identifier.</li>
+              <li>If you <strong>decline</strong>, you will still see ads, but the App and AdMob cannot access your advertising identifier (IDFA) or use it to track you across other companies' apps or websites. Ad selection and measurement may still use other data permitted by Apple and will respect your applicable consent and privacy settings; declining ATT by itself does not guarantee contextual-only ads.</li>
+            </ul>
+            <p>
+              <strong>Consent in the EEA, UK, and Switzerland.</strong> Where required, we present a
+              Google-certified consent message (Google's User Messaging Platform) before serving
+              ads, so you can grant or refuse consent for advertising and related analytics storage
+              in line with GDPR.
+            </p>
+            <p><strong>Changing your mind:</strong></p>
+            <ul>
+              <li>In the App: <strong>Settings → Privacy → Manage Ad Privacy</strong>.</li>
+              <li>On iOS: <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
+              <li>On Android: <strong>Settings → Google → Ads</strong>.</li>
+            </ul>
+            <p>
+              Google's use of advertising data is governed by
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner sites/apps</a>
+              and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+            </p>
+            <p>
+              <strong>Operator Pass / ad-free.</strong> Subscribers to our ad-free entitlement are
+              not shown ads and are not asked for tracking permission for advertising purposes.
+            </p>
 
-    <hr class="section"/>
-    <h2>6. Service Providers and Third Parties</h2>
-    <ul>
-      <li><strong>Google (Firebase Analytics, Firebase Crashlytics, AdMob)</strong> — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
-      <li><strong>RevenueCat</strong> (subscription/purchase management) — <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">https://www.revenuecat.com/privacy</a></li>
-      <li><strong>Apple</strong> (App Store / StoreKit payments, Game Center, Push Notifications) — <a href="https://www.apple.com/legal/privacy" target="_blank" rel="noopener">https://www.apple.com/legal/privacy</a></li>
-      <li><strong>Expo</strong> (push notification delivery) — <a href="https://expo.dev/privacy" target="_blank" rel="noopener">https://expo.dev/privacy</a></li>
-    </ul>
-    <p>
-      These providers process data under their own privacy policies. Apple processes your payment and Game Center identity; we do not receive your payment card details or real identity.
-    </p>
+            <h2>4. How We Use Your Data</h2>
+            <ul>
+              <li>Operate core gameplay and save progress locally.</li>
+              <li>Diagnose crashes and improve performance and features.</li>
+              <li>Serve, cap, measure, and (with consent) personalize advertising.</li>
+              <li>Provide, restore, and validate in-app purchases and subscriptions.</li>
+              <li>Send notifications you have opted into.</li>
+              <li>Detect and prevent fraud and abuse.</li>
+            </ul>
+            <p>We do not sell your personal data. Sharing is limited to the service providers listed below, acting on our behalf or as independent controllers for advertising.</p>
 
-    <hr class="section"/>
-    <h2>7. Data Retention</h2>
-    <ul>
-      <li><strong>On‑device data</strong> (game progress) remains until you delete the App.</li>
-      <li><strong>Analytics and crash data</strong> are retained according to Firebase's standard retention periods.</li>
-      <li><strong>Advertising data</strong> is retained by Google per its policies.</li>
-      <li><strong>Purchase records</strong> are retained by RevenueCat and Apple as needed for entitlement and legal/financial purposes.</li>
-    </ul>
+            <h2>5. Legal Bases (EEA / UK GDPR)</h2>
+            <ul>
+              <li><strong>Consent</strong> — personalized advertising and, where applicable, analytics and the use of advertising identifiers.</li>
+              <li><strong>Legitimate interests</strong> — non-personalized advertising, crash diagnostics, security, and basic product analytics.</li>
+              <li><strong>Contract</strong> — processing purchases and delivering subscription entitlements.</li>
+            </ul>
 
-    <hr class="section"/>
-    <h2>8. Your Rights and Choices</h2>
-    <p>
-      Depending on where you live, you may have rights to access, correct, delete, port, or restrict processing of your personal data, and to object to certain processing.
-    </p>
-    <ul>
-      <li><strong>EEA/UK:</strong> GDPR rights, including the right to lodge a complaint with your supervisory authority.</li>
-      <li><strong>California (CCPA/CPRA):</strong> the right to know, delete, and opt out of "sharing" of personal information for cross‑context behavioral advertising. You can exercise the opt‑out using the tracking/consent controls in Section 3. We do not sell personal information for money.</li>
-    </ul>
-    <p>
-      To exercise any right, contact <a href="mailto:support@jobee.dev">support@jobee.dev</a>. Because much of the data is pseudonymous and not linked to your identity, we may be unable to associate a request with a specific individual; we will ask for information needed to locate relevant data where possible.
-    </p>
-    <p>
-      Other controls:
-    </p>
-    <ul>
-      <li><strong>Notifications:</strong> manage in your device Settings or in‑App settings.</li>
-      <li><strong>Advertising:</strong> see Section 3.</li>
-      <li><strong>Delete all local data:</strong> delete the App.</li>
-    </ul>
+            <h2>6. Service Providers and Third Parties</h2>
+            <ul>
+              <li><strong>Google (Firebase Analytics, Firebase Crashlytics, AdMob)</strong> — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+              <li><strong>RevenueCat</strong> (subscription/purchase management) — <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
+              <li><strong>Apple</strong> (App Store / StoreKit payments, Game Center, Push Notifications) — <a href="https://www.apple.com/legal/privacy" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
+              <li><strong>Expo</strong> (push notification delivery) — <a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a></li>
+            </ul>
 
-    <hr class="section"/>
-    <h2>9. Children's Privacy</h2>
-    <p>
-      The App is not directed to children under 13 (or the equivalent minimum age in your jurisdiction) and we do not knowingly collect personal information from children. If you believe a child has provided us data, contact us and we will delete it. Advertising is configured for a general (non‑child‑directed) audience.
-    </p>
+            <h2>7. Data Retention</h2>
+            <ul>
+              <li><strong>On-device data</strong> (game progress) remains until you delete the App.</li>
+              <li><strong>Analytics and crash data</strong> are retained according to Firebase's standard retention periods.</li>
+              <li><strong>Advertising data</strong> is retained by Google per its policies.</li>
+              <li><strong>Purchase records</strong> are retained by RevenueCat and Apple as needed for entitlement and legal/financial purposes.</li>
+            </ul>
 
-    <hr class="section"/>
-    <h2>10. Security</h2>
-    <p>
-      We rely on reputable providers (Google, Apple, RevenueCat) and platform protections. Game data is stored locally on your device. No method of transmission or storage is completely secure, but we take reasonable measures to protect your information.
-    </p>
+            <h2>8. Your Rights and Choices</h2>
+            <p>Depending on where you live (including EEA/UK GDPR and California CCPA/CPRA), you may have rights to access, correct, delete, port, restrict, or opt out of cross-context behavioral advertising. We do not sell personal information for money.</p>
+            <p>To exercise any right, contact <a href="mailto:support@jobee.dev">support@jobee.dev</a>. You can delete all local data by deleting the App.</p>
 
-    <hr class="section"/>
-    <h2>11. International Transfers</h2>
-    <p>
-      Our service providers may process data in countries other than your own, including the United States. Where required, they rely on appropriate safeguards (such as Standard Contractual Clauses) for international transfers.
-    </p>
+            <h2>9. Children's Privacy</h2>
+            <p>The App is not directed to children under 13 (or the equivalent minimum age in your jurisdiction) and we do not knowingly collect personal information from children. Advertising is configured for a general (non-child-directed) audience.</p>
 
-    <hr class="section"/>
-    <h2>12. Changes to This Policy</h2>
-    <p>
-      We may update this policy as the App evolves. Material changes will be reflected by an updated Effective Date at the top of this page. Continued use of the App after an update constitutes acceptance of the revised policy.
-    </p>
+            <h2>10. Security</h2>
+            <p>We rely on reputable providers (Google, Apple, RevenueCat) and platform protections. Game data is stored locally on your device.</p>
 
-    <hr class="section"/>
-    <h2>13. Contact</h2>
-    <p>
-      Jobee Developments Ltd.<br/>
-      <strong>Email:</strong> <a href="mailto:support@jobee.dev">support@jobee.dev</a><br/>
-      <strong>Support:</strong> <a href="https://jobee.dev/support" target="_blank" rel="noopener">https://jobee.dev/support</a>
-    </p>
+            <h2>11. International Transfers</h2>
+            <p>Our service providers may process data in countries other than your own, including the United States, relying on appropriate safeguards such as Standard Contractual Clauses where required.</p>
 
-    <hr/>
-    <p class="meta">
-      This document is provided for transparency and to support App Store and Google Play submission requirements. It is not legal advice; consider having it reviewed by a qualified professional for your specific jurisdictions.
-    </p>
-  </main>
-  <div data-site-footer></div>
-  <script>
-    const canvas = document.getElementById('matrix');
-    const ctx = canvas.getContext('2d');
-    function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; init(); }
-    window.addEventListener('resize', resize);
-    const chars = 'アカサタナハマヤラワ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ$#*+-/~=_';
-    let columns = [], fontSize = 14;
-    function init() {
-      const cols = Math.floor(canvas.width / fontSize);
-      columns = new Array(cols).fill(1);
-    }
-    function draw() {
-      ctx.fillStyle = 'rgba(0,0,0,0.08)';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.fillStyle = 'rgba(0,229,255,0.8)';
-      ctx.font = fontSize + 'px "IBM Plex Mono", monospace';
-      for (let i = 0; i < columns.length; i++) {
-        const text = chars.charAt(Math.floor(Math.random() * chars.length));
-        ctx.fillText(text, i * fontSize, columns[i] * fontSize);
-        if (columns[i] * fontSize > canvas.height && Math.random() > 0.975) columns[i] = 0;
-        columns[i]++;
-      }
-      requestAnimationFrame(draw);
-    }
-    resize();
-    requestAnimationFrame(draw);
-  </script>
-</body>
+            <h2>12. Changes to This Policy</h2>
+            <p>We may update this policy as the App evolves. Material changes will be reflected by an updated Effective Date at the top of this page.</p>
+
+            <h2>13. Contact</h2>
+            <p>
+              Jobee Developments Ltd<br />
+              Email: <a href="mailto:support@jobee.dev">support@jobee.dev</a><br />
+              Support: <a href="/support.html">https://jobee.dev/support.html</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">Independent mobile games studio building strategy, simulation, and puzzle titles.</p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

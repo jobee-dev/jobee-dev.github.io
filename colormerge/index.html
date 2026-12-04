@@ -2,38 +2,36 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.ico" />
 
-    <title>Colour Merge – Dreamy Physics Puzzle Game</title>
+    <title>Colour Merge | Physics Puzzle Game for iOS | Jobee Developments Ltd</title>
     <meta
       name="description"
-      content="Dive into Colour Merge—a hyper-casual puzzle game where color, physics, and strategy collide! Merge vibrant balls, create dazzling colors, and master the rainbow."
+      content="Colour Merge is a tactile physics puzzle game for iOS where colour-matching merge mechanics meet realistic motion."
     />
     <meta
       name="keywords"
-      content="colour merge, color merge, physics puzzle, merge game, casual game, mobile game, 2048, puzzle app, jobee development"
+      content="colour merge, color merge, physics puzzle, merge game, casual game, mobile game, puzzle app, jobee developments"
     />
-    <link rel="canonical" href="https://jobee.dev/colour_merge.html" />
+    <link rel="canonical" href="https://jobee.dev/colormerge/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jobee.dev/colour_merge.html" />
-    <meta property="og:title" content="Colour Merge – Dreamy Physics Puzzle Game" />
+    <meta property="og:url" content="https://jobee.dev/colormerge/" />
+    <meta property="og:title" content="Colour Merge | Physics Puzzle Game" />
     <meta
       property="og:description"
-      content="Merge vibrant balls, create dazzling colors, and master the rainbow in this addictive physics puzzle game for iOS & Android."
+      content="Merge vibrant spheres, build chain reactions, and master the spectrum in this clean physics puzzle game for iOS."
     />
-    <meta property="og:image" content="https://i.imgur.com/G5g2mJc.png" />
-
+    <meta property="og:image" content="https://jobee.dev/colormerge/images/home.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@jobee_dev" />
-    <meta name="twitter:title" content="Colour Merge – Dreamy Physics Puzzle Game" />
+    <meta name="twitter:title" content="Colour Merge | Physics Puzzle Game" />
     <meta
       name="twitter:description"
-      content="Merge vibrant balls, create dazzling colors, and master the rainbow in this addictive physics puzzle game."
+      content="Merge vibrant spheres and master the spectrum in this clean physics puzzle game for iOS."
     />
-    <meta name="twitter:image" content="https://i.imgur.com/G5g2mJc.png" />
+    <meta name="twitter:image" content="https://jobee.dev/colormerge/images/home.png" />
 
     <script type="application/ld+json">
       {
@@ -45,7 +43,7 @@
         "genre": "Puzzle",
         "publisher": {
           "@type": "Organization",
-          "name": "Jobee Development",
+          "name": "Jobee Developments Ltd",
           "url": "https://jobee.dev"
         },
         "offers": {
@@ -53,359 +51,238 @@
           "price": "0.00",
           "priceCurrency": "USD"
         },
-        "description": "Colour Merge is a hyper-casual mobile puzzle game that fuses color-matching merge mechanics with realistic physics, wrapped in a dreamy, minimalist aesthetic."
+        "description": "Colour Merge is a mobile physics puzzle game that fuses colour-matching merge mechanics with realistic motion."
       }
     </script>
-    
-    <!-- Tailwind CSS Script - Required for header layout -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="/assets/site-chrome.css" />
-    <script src="/assets/site-chrome.js" defer></script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet"
-    />
-
-    <style>
-      :root {
-        /* Page-specific variables */
-        --gradient-start: #667eea;
-        --gradient-mid: #764ba2;
-        --gradient-end: #f093fb;
-        --text-primary: rgba(255, 255, 255, 0.9);
-        --text-secondary: rgba(255, 255, 255, 0.7);
-        --text-muted: rgba(255, 255, 255, 0.4);
-        --glass-surface: rgba(255, 255, 255, 0.15);
-        --subtle-surface: rgba(255, 255, 255, 0.1);
-        --shadow-color: rgba(46, 38, 77, 0.3);
-        
-        /* Spacing System */
-        --space-sm: 8px;
-        --space-md: 16px;
-        --space-lg: 24px;
-        --space-xl: 40px;
-        --space-xxl: 60px;
-      }
-
-      html {
-        scroll-behavior: smooth;
-      }
-      body {
-        font-family: "Inter", sans-serif;
-        background-color: var(--gradient-mid);
-        color: var(--text-primary);
-        overflow-x: hidden;
-      }
-      
-      .gradient-background {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background-image: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
-        z-index: -2;
-      }
-
-      .code {
-        font-family: "IBM Plex Mono", monospace;
-      }
-      .glow {
-        color: #fff; /* Bright text for glow effect */
-        text-shadow: 0 0 8px var(--gradient-end), 0 0 16px var(--gradient-end);
-      }
-
-      @media (max-width: 768px) {
-        .desktop-nav { display: none; }
-        .mobile-nav { display: block; }
-      }
-      @media (min-width: 769px) {
-        .desktop-nav { display: flex; }
-        .mobile-nav { display: none; }
-      }
-
-      /* Main Content & Sections (Page-Specific Theme) */
-      main {
-        padding: 0 var(--space-lg);
-      }
-      section {
-        max-width: 1100px;
-        margin: 0 auto;
-        padding: var(--space-xxl) 0;
-      }
-
-      .hero {
-        min-height: 90vh;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        padding-top: 100px;
-        position: relative;
-      }
-      .hero h1 {
-        font-size: 2.5rem;
-        font-weight: 300;
-        letter-spacing: 4px;
-        text-transform: lowercase;
-        margin-bottom: var(--space-md);
-        animation: fadeIn 1s ease-out, float 8s ease-in-out infinite;
-      }
-      .hero p {
-        font-size: 1.125rem;
-        font-weight: 400;
-        max-width: 600px;
-        color: var(--text-secondary);
-        line-height: 1.6;
-        margin-bottom: var(--space-xl);
-        animation: fadeIn 1s ease-out forwards;
-        animation-delay: 0.2s;
-        opacity: 0;
-      }
-      .hero-screenshot {
-        width: 250px;
-        height: auto;
-        border-radius: 40px;
-        box-shadow: 0 20px 40px var(--shadow-color);
-        animation: fadeIn 1s ease-out forwards, float 8s ease-in-out infinite;
-        opacity: 0;
-        animation-delay: 0.4s;
-        margin-top: var(--space-xl);
-        border: 4px solid rgba(255,255,255,0.2);
-      }
-
-      .cta-buttons {
-        display: flex;
-        gap: var(--space-md);
-        margin-top: var(--space-lg);
-        animation: fadeIn 1s ease-out forwards;
-        animation-delay: 0.6s;
-        opacity: 0;
-      }
-      .cta-button {
-        display: inline-flex;
-        align-items: center;
-        padding: 14px 28px;
-        background-color: var(--glass-surface);
-        color: var(--text-primary);
-        text-decoration: none;
-        border-radius: 50px;
-        font-weight: 500;
-        font-size: 1rem;
-        transition: all 0.3s ease;
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        backdrop-filter: blur(5px);
-      }
-      .cta-button:hover {
-        background-color: rgba(255, 255, 255, 0.25);
-        transform: translateY(-3px);
-        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-      }
-      .cta-button .material-icons {
-        margin-right: var(--space-sm);
-        font-size: 24px;
-      }
-
-      .section-title {
-        text-align: center;
-        font-size: 2rem;
-        font-weight: 300;
-        margin-bottom: var(--space-xl);
-        letter-spacing: 2px;
-      }
-      .features-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: var(--space-lg);
-      }
-      .feature-card {
-        background: var(--glass-surface);
-        padding: var(--space-lg);
-        border-radius: 24px;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        transition: transform 0.3s ease;
-        animation: float 8s ease-in-out infinite;
-      }
-      .feature-card:hover { transform: translateY(-10px) scale(1.02); }
-      .feature-icon {
-        background: var(--subtle-surface);
-        width: 60px;
-        height: 60px;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-bottom: var(--space-md);
-      }
-      .feature-icon .material-icons { font-size: 32px; color: #fff; }
-      .feature-card h3 {
-        font-size: 1.25rem;
-        font-weight: 500;
-        margin-bottom: var(--space-sm);
-      }
-      .feature-card p {
-        color: var(--text-secondary);
-        font-weight: 400;
-        line-height: 1.5;
-      }
-      
-      .gallery-container {
-        display: flex;
-        justify-content: center;
-        gap: var(--space-lg);
-        flex-wrap: wrap;
-      }
-      .gallery-container img {
-        width: 240px;
-        height: auto;
-        border-radius: 30px;
-        box-shadow: 0 15px 30px var(--shadow-color);
-        border: 3px solid rgba(255,255,255,0.15);
-        transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
-        animation: float 8s ease-in-out infinite;
-      }
-      .gallery-container img:hover {
-        transform: scale(1.05) translateY(-15px);
-        z-index: 10;
-      }
-      
-      .final-cta { text-align: center; }
-      .final-cta h2 {
-        font-size: 2rem;
-        font-weight: 300;
-        margin-bottom: var(--space-lg);
-        letter-spacing: 2px;
-      }
-
-      footer {
-        text-align: center;
-        padding: var(--space-xl) var(--space-lg);
-        font-size: 0.875rem;
-        color: var(--text-muted);
-        border-top: 1px solid rgba(255,255,255,0.1);
-        background: rgba(0,0,0,0.2);
-      }
-      footer a {
-        color: var(--text-secondary);
-        text-decoration: none;
-        border-bottom: 1px solid transparent;
-        transition: all 0.3s;
-      }
-      footer a:hover {
-        color: #fff;
-        border-bottom-color: var(--text-secondary);
-      }
-
-      @keyframes float {
-        0% { transform: translateY(0px); }
-        50% { transform: translateY(-12px); }
-        100% { transform: translateY(0px); }
-      }
-      @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(20px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-
-      @media (max-width: 768px) {
-        .hero h1 { font-size: 2rem; }
-        .hero p { font-size: 1rem; }
-        .cta-buttons { flex-direction: column; align-items: center; }
-        .section-title, .final-cta h2 { font-size: 1.75rem; }
-        section { padding: var(--space-xl) 0; }
-        .gallery-container img { width: 180px; }
-      }
-
-    </style>
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
   </head>
-  <body data-site-page="colormerge">
-    <div class="gradient-background"></div>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link is-active">Games</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
 
-    <div data-site-header></div>
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
 
     <main>
-        <!-- Hero Section -->
-        <header class="hero">
-            <h1>colour merge</h1>
-            <p>
-                A hyper-casual puzzle game that fuses color-matching merge mechanics with realistic physics, wrapped in a dreamy, minimalist aesthetic.
+      <!-- Hero Band (Clean Off-White Gallery Surface — Colour Merge pops naturally) -->
+      <section class="page-hero page-hero--white hero-slide--light">
+        <div class="wrap page-hero--split">
+          <div>
+            <p class="hero-meta">Physics Puzzle · Live on iOS</p>
+            <h1 class="page-hero__title">Colour<br />Merge</h1>
+            <p class="page-hero__lead">
+              A tactile physics puzzle that fuses colour-matching merge mechanics with realistic
+              motion—calm, clean, and built for quick reading on mobile.
             </p>
-            <div class="cta-buttons">
-                <a href="https://apps.apple.com/gb/app/colour-merge/id6748066557" class="cta-button" target="_blank" rel="noopener"><span class="material-icons">apple</span> App Store – Out Now</a>
+            <div class="hero-actions">
+              <a
+                href="https://apps.apple.com/gb/app/colour-merge/id6748066557"
+                class="btn-solid"
+                target="_blank"
+                rel="noopener"
+              >
+                Download on iOS ↗
+              </a>
+              <a href="/colormerge/privacy.html" class="btn-outline">Privacy Policy</a>
             </div>
-            <img src="images/home.png" alt="Colour Merge home screen on a phone" class="hero-screenshot" />
-        </header>
+          </div>
+          <div class="hero-visual">
+            <div class="device-shot">
+              <img src="images/screenshot1.png" alt="Colour Merge gameplay on iOS" />
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <!-- Features Section -->
-        <section id="features">
-            <h2 class="section-title">Why You'll Love Colour Merge</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><span class="material-icons">device_hub</span></div>
-                    <h3>Addictive Merge Gameplay</h3>
-                    <p>Tap to drop, match colors, and merge your way to higher scores. Simple to learn, impossible to put down!</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><span class="material-icons">bubble_chart</span></div>
-                    <h3>Realistic Physics Fun</h3>
-                    <p>Every ball bounces, rolls, and stacks with lifelike motion, making each game unique and full of surprises.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><span class="material-icons">palette</span></div>
-                    <h3>Dreamy Minimalist Design</h3>
-                    <p>Enjoy a clean interface with soft gradients, glassy effects, and smooth animations designed for visual delight.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><span class="material-icons">all_inclusive</span></div>
-                    <h3>Endless Challenge</h3>
-                    <p>No levels, no timers. Just you and your strategy. How high can you score before the board overflows?</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><span class="material-icons">bolt</span></div>
-                    <h3>Power-Ups & Combos</h3>
-                    <p>Unleash Bombs, Rainbow Balls, and more to clear space and trigger epic chain reactions.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><span class="material-icons">public</span></div>
-                    <h3>Global Leaderboards</h3>
-                    <p>Compete with friends and players worldwide. Share your high scores with a single tap!</p>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Gallery Section -->
-        <section id="gallery">
-            <h2 class="section-title">A Glimpse of the Dream</h2>
-            <div class="gallery-container">
-                <img src="images/screenshot1.png" alt="Colour Merge Game Screen" />
-                <img src="images/screenshot2.png" alt="Colour Merge Quests Screen" />
-                <img src="images/screenshot3.png"" alt="Colour Merge Skins Screen" />
-                <img src="images/screenshot4.png" alt="Colour Merge Game Screen" />
-            </div>
-        </section>
+      <!-- Features Band (Pure Black) -->
+      <section class="band band--black">
+        <div class="wrap">
+          <p class="kicker">Design</p>
+          <h2 class="band-title" style="max-width: 18ch;">Simple to start. Deep under gravity.</h2>
+          <p class="band-copy">
+            No timers, no clutter—just momentum, placement, and chain reactions before the board
+            reaches the line.
+          </p>
 
-        <!-- Final CTA Section -->
-        <section class="final-cta">
-            <h2>Download now and start merging your way to the top!</h2>
-            <div class="cta-buttons" style="justify-content: center;">
-                <a href="https://apps.apple.com/gb/app/colour-merge/id6748066557" class="cta-button" target="_blank" rel="noopener"><span class="material-icons">apple</span> App Store – Out Now</a>
+          <div class="pillars">
+            <div>
+              <p class="pillar__num">01 · Mechanics</p>
+              <h3 class="pillar__title">Merge progression</h3>
+              <p class="pillar__copy">
+                Tap to drop, match identical colours, and merge spheres up the spectrum to open
+                space and climb the score.
+              </p>
             </div>
-        </section>
+            <div>
+              <p class="pillar__num">02 · Motion</p>
+              <h3 class="pillar__title">Realistic physics</h3>
+              <p class="pillar__copy">
+                Every sphere bounces, rolls, and settles with responsive weight, turning small
+                angles into unexpected setups.
+              </p>
+            </div>
+            <div>
+              <p class="pillar__num">03 · Strategy</p>
+              <h3 class="pillar__title">Power-ups &amp; combos</h3>
+              <p class="pillar__copy">
+                Use tactical power-ups to clear tight corners, rescue a crowded board, and trigger
+                chain reactions.
+              </p>
+            </div>
+          </div>
 
+          <div class="ruled-index">
+            <div class="ruled-index__item">
+              <h3>Endless play</h3>
+              <p>No levels or countdown timers—play at your own pace and beat your best run.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Daily quests</h3>
+              <p>Focused objectives that reward clever merges and clean board management.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Unlockable themes</h3>
+              <p>Switch visual palettes and skins while keeping the board crisp and legible.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Global leaderboards</h3>
+              <p>Compare scores with friends and players worldwide via Game Center.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Band (Pure White) -->
+      <section class="band band--white">
+        <div class="wrap">
+          <p class="kicker">Screens</p>
+          <h2 class="band-title">Inside the game.</h2>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/home.png" alt="Colour Merge home screen" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Start screen</span>
+                <span class="gallery-item__tag">Menu</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/screenshot1.png" alt="Colour Merge gameplay board" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Physics board</span>
+                <span class="gallery-item__tag">Play</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/screenshot2.png" alt="Colour Merge quests screen" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Quests</span>
+                <span class="gallery-item__tag">Goals</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/screenshot3.png" alt="Colour Merge skins screen" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Skins</span>
+                <span class="gallery-item__tag">Themes</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing CTA Band (Off-White) -->
+      <section class="band band--offwhite">
+        <div class="wrap manifesto">
+          <h2 class="manifesto__lead">Play Colour Merge on iOS.</h2>
+          <div>
+            <p class="manifesto__copy">
+              Free to download on the App Store. Questions or feedback? Reach us on the support
+              page.
+            </p>
+            <div class="band-actions" style="margin-top: 1.5rem;">
+              <a
+                href="https://apps.apple.com/gb/app/colour-merge/id6748066557"
+                class="btn-solid"
+                style="background: var(--black); color: var(--white);"
+                target="_blank"
+                rel="noopener"
+              >
+                App Store ↗
+              </a>
+              <a href="/support.html" class="link-arrow">Support →</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <div data-site-footer></div>
-        
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/colormerge/privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

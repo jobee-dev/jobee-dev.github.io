@@ -1,35 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.ico" />
 
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>HackerSim – Cyber Strategy Simulation | Jobee Development</title>
+    <title>HackerSim | Cyber Strategy Simulation | Jobee Developments Ltd</title>
     <meta
       name="description"
-      content="Enter the digital underground. Build a cyber empire through strategic hacking, real-time markets, mining, botnets, research, and a living Heat system."
+      content="Build a cyber empire through strategic hacking, real-time markets, mining, botnets, research, and a living Heat system that fights back."
     />
     <meta
       name="keywords"
-      content="hackersim, hacking simulator, cyber strategy game, mobile simulation, botnet, crypto market, mining, heat system, jobee development"
+      content="hackersim, hacking simulator, cyber strategy game, mobile simulation, botnet, crypto market, mining, heat system, jobee developments"
     />
     <link rel="canonical" href="https://jobee.dev/hackersim/" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jobee.dev/hackersim/" />
-    <meta property="og:title" content="HackerSim – Cyber Strategy Simulation" />
+    <meta property="og:title" content="HackerSim | Cyber Strategy Simulation" />
     <meta
       property="og:description"
-      content="Build your cyber empire through strategic hacking, real-time market trading, mining ops, botnets, and a living Heat system that fights back."
+      content="Strategic hacking, real-time market trading, mining ops, botnets, and a living Heat system that fights back."
     />
     <meta property="og:image" content="https://og-screenshot.jobee-dev.workers.dev/hackersim" />
-
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@jobee_dev" />
-    <meta name="twitter:title" content="HackerSim – Cyber Strategy Simulation" />
+    <meta name="twitter:title" content="HackerSim | Cyber Strategy Simulation" />
     <meta
       name="twitter:description"
       content="Strategic hacking, market trading, mining, botnets, research, hardware upgrades, and a living Heat system."
@@ -54,390 +51,215 @@
           "price": "0.00",
           "priceCurrency": "USD"
         },
-        "description": "Enter the digital underground. Build a cyber empire through strategic hacking, real-time market trading, mining operations, botnets, research, and a living Heat system that fights back."
+        "description": "Build a cyber empire through strategic hacking, real-time market trading, mining operations, botnets, research, and a living Heat system that fights back."
       }
     </script>
 
-    <link rel="stylesheet" href="/assets/site-core.css" />
-    <link rel="stylesheet" href="/assets/site-chrome.css" />
-    <script src="/assets/site-chrome.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-
-    <style>
-      /* ===========================================================
-         HackerSim — operator HUD on site-core. One hero terminal,
-         primary systems with live mini-visuals, compact toolkit.
-         =========================================================== */
-      body[data-site-page="hackersim"] {
-        --text: #e9f6fa;
-        --muted: #7e8d94;
-        --accent: #00e5ff;        /* cyan */
-        --accent-2: #ff00e5;      /* magenta */
-        --accent-soft: rgba(0, 229, 255, 0.12);
-        --accent-strong: rgba(0, 229, 255, 0.24);
-        --line: rgba(0, 229, 255, 0.16);
-        --line-strong: rgba(0, 229, 255, 0.3);
-        --card-bg: rgba(8, 11, 14, 0.82);
-        --card-radius: 10px;
-        --radius-pill: 10px;
-
-        background:
-          radial-gradient(circle at 50% -10%, rgba(0, 229, 255, 0.12), transparent 26rem),
-          radial-gradient(circle at 90% 12%, rgba(255, 0, 229, 0.08), transparent 24rem),
-          #000;
-      }
-      body[data-site-page="hackersim"]::before {
-        content: "";
-        position: fixed;
-        inset: 0;
-        pointer-events: none;
-        z-index: 0;
-        background-image:
-          linear-gradient(rgba(0, 229, 255, 0.045) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(0, 229, 255, 0.045) 1px, transparent 1px);
-        background-size: 60px 60px;
-        mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 70%);
-      }
-
-      .mono { font-family: var(--font-mono); }
-
-      /* Hero ----------------------------------------------------------- */
-      .hero {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(340px, 0.95fr);
-        gap: 2.5rem;
-        align-items: center;
-      }
-      .hero-title {
-        font-family: var(--font-mono);
-        font-weight: 700;
-        font-size: clamp(2.8rem, 6vw, 5rem);
-        letter-spacing: 0.02em;
-        color: var(--accent);
-        text-shadow: 0 0 14px var(--accent), 0 0 30px rgba(255, 0, 229, 0.3);
-      }
-      .hero__badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.6rem 0 0; padding: 0; list-style: none; }
-      .badge {
-        padding: 0.35rem 0.7rem; border-radius: 999px;
-        font-family: var(--font-mono); font-size: 0.68rem;
-        letter-spacing: 0.08em; text-transform: uppercase;
-      }
-      .badge--cyan { background: rgba(0, 229, 255, 0.1); color: var(--accent); border: 1px solid rgba(0, 229, 255, 0.3); }
-      .badge--mag { background: rgba(255, 0, 229, 0.1); color: var(--accent-2); border: 1px solid rgba(255, 0, 229, 0.3); }
-
-      /* Single signature CTA (kept from old design, the one flashy element) */
-      @keyframes scan { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
-      .term-btn {
-        position: relative; display: inline-flex; align-items: center; justify-content: center;
-        gap: 10px; margin-top: 1.8rem; padding: 0.95rem 1.3rem;
-        font-family: var(--font-mono); font-weight: 700; letter-spacing: 1px;
-        color: #fff; text-decoration: none; text-transform: uppercase; border-radius: 10px;
-        background: #07090c;
-        border: 2px solid transparent;
-        background-image: linear-gradient(#07090c, #07090c), linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent));
-        background-origin: border-box; background-clip: padding-box, border-box;
-        box-shadow: 0 0 22px rgba(0, 229, 255, 0.2);
-      }
-      .term-btn:hover { animation: scan 1.6s linear infinite; background-size: 100% 100%, 200% 100%; transform: translateY(-1px); }
-      .term-caret { color: var(--accent); }
-
-      /* Terminal console (the one persistent effect) */
-      .terminal {
-        border: 1px solid var(--line);
-        border-radius: 10px;
-        background: rgba(6, 8, 10, 0.92);
-        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-        overflow: hidden;
-      }
-      .terminal__bar { display: flex; align-items: center; gap: 7px; padding: 0.6rem 0.85rem; background: rgba(255, 255, 255, 0.03); border-bottom: 1px solid var(--line); }
-      .terminal__bar .d { width: 10px; height: 10px; border-radius: 999px; }
-      .d.red { background: #ff5f56; } .d.amber { background: #ffbd2e; } .d.green { background: #27c93f; }
-      .terminal__bar .path { margin-left: 0.6rem; font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
-      .terminal__body { padding: 1rem 1.1rem; min-height: 220px; }
-      #cli-feed { margin: 0; font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.9; color: #b9e9f2; white-space: pre-wrap; word-break: break-word; }
-
-      /* Primary systems bento ------------------------------------------ */
-      .systems {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-      }
-      .syscard {
-        display: flex; flex-direction: column;
-        padding: 1.4rem;
-        border: 1px solid var(--line);
-        border-radius: 12px;
-        background: var(--card-bg);
-        box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4);
-      }
-      .syscard__meta { margin: 0 0 0.5rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
-      .syscard__name { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: 1.5rem; letter-spacing: -0.02em; }
-      .syscard__copy { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.65; }
-      .syscard__viz { margin-top: 1.3rem; padding-top: 1.2rem; border-top: 1px solid rgba(255, 255, 255, 0.05); }
-
-      /* viz: hack pipeline */
-      .pipeline { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-family: var(--font-mono); font-size: 0.68rem; }
-      .pipeline .stage { padding: 0.3rem 0.5rem; border: 1px solid var(--line); border-radius: 5px; color: var(--muted); }
-      .pipeline .stage--active { color: var(--accent); border-color: var(--accent); box-shadow: 0 0 12px rgba(0, 229, 255, 0.2); }
-      .pipeline .arr { color: var(--accent-2); }
-
-      /* viz: heat gauge */
-      .gauge { height: 0.6rem; border-radius: 999px; background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line); overflow: hidden; }
-      .gauge__bar { height: 100%; background: linear-gradient(90deg, #11ff88, #ffb24a 55%, #ff0033); animation: heat 4s ease-in-out infinite; }
-      @keyframes heat { 0%, 100% { width: 32%; } 50% { width: 76%; } }
-      .gauge__label { display: flex; justify-content: space-between; margin-top: 0.5rem; font-family: var(--font-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
-
-      /* viz: market sparkline */
-      .spark { display: flex; align-items: flex-end; gap: 3px; height: 48px; }
-      .spark span { flex: 1; background: linear-gradient(180deg, var(--accent), rgba(0, 229, 255, 0.15)); border-radius: 2px 2px 0 0; }
-
-      /* viz: botnet nodes */
-      .nodes { position: relative; height: 60px; }
-      .node { position: absolute; width: 0.6rem; height: 0.6rem; border-radius: 999px; background: var(--accent); transform: translate(-50%, -50%); box-shadow: 0 0 10px var(--accent); }
-      .node--mag { background: var(--accent-2); box-shadow: 0 0 10px var(--accent-2); }
-      .node::after { content: ""; position: absolute; inset: -4px; border-radius: 999px; border: 1px solid currentColor; opacity: 0.4; animation: nping 2.6s ease-out infinite; }
-      @keyframes nping { 0% { transform: scale(0.6); opacity: 0.5; } 100% { transform: scale(2.6); opacity: 0; } }
-
-      /* Compact toolkit grid ------------------------------------------- */
-      .toolkit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
-      .tool {
-        padding: 0.95rem 1rem;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.015);
-      }
-      .tool h4 { margin: 0; display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--text); }
-      .tool h4::before { content: "▸"; color: var(--accent); }
-      .tool p { margin: 0.45rem 0 0; font-size: 0.8rem; line-height: 1.55; color: var(--muted); }
-
-      /* Why / notice --------------------------------------------------- */
-      .why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-      .why .card { background: var(--card-bg); border-radius: 10px; }
-      .why .card p { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.65; }
-      .why .card strong { color: var(--accent); display: block; margin-bottom: 0.4rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; }
-
-      .notice {
-        margin-top: 1.5rem;
-        padding: 1.1rem 1.25rem;
-        border: 1px solid rgba(255, 90, 77, 0.4);
-        border-radius: 10px;
-        background: rgba(255, 90, 77, 0.06);
-        color: var(--muted);
-        font-family: var(--font-mono);
-        font-size: 0.82rem;
-        line-height: 1.7;
-      }
-      .notice strong { color: #ff7a6e; }
-
-      @media (max-width: 900px) {
-        .hero { grid-template-columns: 1fr; }
-        .systems, .why { grid-template-columns: 1fr; }
-        .toolkit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      }
-      @media (max-width: 560px) {
-        .toolkit { grid-template-columns: 1fr; }
-      }
-    </style>
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
   </head>
-  <body data-site-page="hackersim">
-    <div data-site-header></div>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link is-active">Games</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
 
-    <main class="page-shell">
-      <!-- HERO -->
-      <section class="hero">
-        <div>
-          <p class="eyebrow">Cyber Strategy Simulation</p>
-          <h1 class="hero-title" id="title">HACKER SIM</h1>
-          <p class="lead">
-            Enter the digital underground. Build a cyber empire through strategic hacking,
-            real-time market trading, mining operations, and a living Heat system that
-            fights back.
-          </p>
-          <ul class="hero__badges">
-            <li class="badge badge--cyan">Simulation</li>
-            <li class="badge badge--mag">Strategy</li>
-            <li class="badge badge--cyan">Offline Progression</li>
-          </ul>
-          <a href="/support.html" class="term-btn"><span class="term-caret">$</span> Join the Waitlist</a>
-        </div>
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
 
-        <div class="terminal" aria-hidden="true">
-          <div class="terminal__bar">
-            <span class="d red"></span><span class="d amber"></span><span class="d green"></span>
-            <span class="path">/var/log/hackersim</span>
+    <main>
+      <!-- Hero Band (Pure Black) -->
+      <section class="page-hero page-hero--black">
+        <div class="wrap page-hero--split">
+          <div>
+            <p class="hero-meta">Cyber Strategy Simulation · In Development</p>
+            <h1 class="page-hero__title">HackerSim</h1>
+            <p class="page-hero__lead">
+              Build an underground operation through multi-stage hacks, real-time markets, mining
+              rigs, botnets, and a living Heat system that actively pushes back.
+            </p>
+            <div class="hero-actions">
+              <a href="/support.html" class="btn-solid">Join the Waitlist</a>
+              <a href="/hackersim/privacy.html" class="btn-outline">Privacy Policy</a>
+            </div>
           </div>
-          <div class="terminal__body"><pre id="cli-feed"></pre></div>
+          <div class="hero-visual">
+            <div class="spec-plate">
+              <div class="spec-plate__row">
+                <span class="spec-plate__k">Status</span>
+                <span class="spec-plate__v">In Production</span>
+              </div>
+              <div class="spec-plate__row">
+                <span class="spec-plate__k">Target Platforms</span>
+                <span class="spec-plate__v">iOS &amp; Android</span>
+              </div>
+              <div class="spec-plate__row">
+                <span class="spec-plate__k">Progression</span>
+                <span class="spec-plate__v">Real-Time &amp; Offline</span>
+              </div>
+              <div class="spec-plate__row">
+                <span class="spec-plate__k">Core Loop</span>
+                <span class="spec-plate__v">Recon → Extract → Cool</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- PRIMARY SYSTEMS -->
-      <section class="section">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Core Loop</p>
-            <h2 class="section-title">Four systems that fight for your attention.</h2>
-          </div>
-          <p class="section-note">
-            Every system interlocks. Push one too hard and the others react — that
-            tension is the game.
+      <!-- Core Loop Band (Pure White) -->
+      <section class="band band--white">
+        <div class="wrap">
+          <p class="kicker">Core Loop</p>
+          <h2 class="band-title" style="max-width: 19ch;">Four systems competing for your attention.</h2>
+          <p class="band-copy">
+            Every system interlocks. Push one too hard and the others react—that tension is the
+            game.
           </p>
-        </div>
 
-        <div class="systems">
-          <article class="syscard">
-            <p class="syscard__meta">Multi-stage hacks</p>
-            <h3 class="syscard__name">Recon to cleanup.</h3>
-            <p class="syscard__copy">Each stage shifts your success odds and risk in real time. Abort late, or push your luck.</p>
-            <div class="syscard__viz pipeline">
-              <span class="stage">Recon</span><span class="arr">→</span>
-              <span class="stage stage--active">Penetrate</span><span class="arr">→</span>
-              <span class="stage">Escalate</span><span class="arr">→</span>
-              <span class="stage">Extract</span><span class="arr">→</span>
-              <span class="stage">Cleanup</span>
+          <div class="pillars pillars--2">
+            <div>
+              <p class="pillar__num">01 · Multi-Stage Hacks</p>
+              <h3 class="pillar__title">Recon to cleanup</h3>
+              <p class="pillar__copy">
+                Move through Recon, Penetrate, Escalate, Extract, and Cleanup. Each stage shifts
+                your odds and exposure in real time—abort early or push your luck.
+              </p>
             </div>
-          </article>
-
-          <article class="syscard">
-            <p class="syscard__meta">Heat system</p>
-            <h3 class="syscard__name">Attention fights back.</h3>
-            <p class="syscard__copy">Every action raises Heat. Too high and targets dry up and success drops — cool it with tactical tools.</p>
-            <div class="syscard__viz">
-              <div class="gauge"><div class="gauge__bar"></div></div>
-              <div class="gauge__label"><span>Heat</span><span>rising</span></div>
+            <div>
+              <p class="pillar__num">02 · Heat System</p>
+              <h3 class="pillar__title">Attention fights back</h3>
+              <p class="pillar__copy">
+                Every operation raises Heat. Run too hot and targets dry up while failure rates
+                spike—lay low, rotate infrastructure, or burn tools to cool down.
+              </p>
             </div>
-          </article>
-
-          <article class="syscard">
-            <p class="syscard__meta">Market</p>
-            <h3 class="syscard__name">Trade the volatility.</h3>
-            <p class="syscard__copy">A simulated crypto economy with trends, seasonal events, alerts, and full price history.</p>
-            <div class="syscard__viz spark">
-              <span style="height:40%"></span><span style="height:62%"></span><span style="height:48%"></span>
-              <span style="height:80%"></span><span style="height:55%"></span><span style="height:90%"></span>
-              <span style="height:70%"></span><span style="height:100%"></span><span style="height:64%"></span>
-              <span style="height:82%"></span>
+            <div>
+              <p class="pillar__num">03 · Live Markets</p>
+              <h3 class="pillar__title">Trade the volatility</h3>
+              <p class="pillar__copy">
+                A simulated crypto economy with trends, seasonal events, price alerts, and full
+                historical charts to hedge or compound your haul.
+              </p>
             </div>
-          </article>
-
-          <article class="syscard">
-            <p class="syscard__meta">Botnets</p>
-            <h3 class="syscard__name">Scale the infection.</h3>
-            <p class="syscard__copy">Deploy malware, choose roles — mining, theft, DDoS — and weigh detection risk against reward.</p>
-            <div class="syscard__viz nodes">
-              <span class="node" style="left:15%;top:50%"></span>
-              <span class="node node--mag" style="left:42%;top:25%"></span>
-              <span class="node" style="left:55%;top:72%"></span>
-              <span class="node" style="left:78%;top:40%"></span>
-              <span class="node node--mag" style="left:90%;top:78%"></span>
+            <div>
+              <p class="pillar__num">04 · Botnets</p>
+              <h3 class="pillar__title">Scale the footprint</h3>
+              <p class="pillar__copy">
+                Deploy nodes across mining, theft, and DDoS roles—weighing passive throughput
+                against rising detection risk.
+              </p>
             </div>
-          </article>
+          </div>
         </div>
       </section>
 
-      <!-- TOOLKIT (secondary systems, compact) -->
-      <section class="section">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Full Toolkit</p>
-            <h2 class="section-title">And everything around the core.</h2>
-          </div>
-          <p class="section-note">
-            Depth without grind — the supporting systems that keep a long game moving.
+      <!-- Full Toolkit Band (Pure Black) -->
+      <section class="band band--black">
+        <div class="wrap">
+          <p class="kicker">Supporting Systems</p>
+          <h2 class="band-title">Depth without grind.</h2>
+          <p class="band-copy">
+            Hardware, research, contracts, and offline progression built to keep a long-term
+            strategy run moving cleanly.
           </p>
-        </div>
 
-        <div class="toolkit">
-          <div class="tool"><h4>Mining</h4><p>Run ops that generate on-chain amounts while you cover electricity costs.</p></div>
-          <div class="tool"><h4>Research &amp; skills</h4><p>Unlock exploits, networking, cryptography, social engineering and more.</p></div>
-          <div class="tool"><h4>Hardware</h4><p>CPU, GPU, RAM, storage, network and cooling — tune for throughput.</p></div>
-          <div class="tool"><h4>Contracts</h4><p>Time-boxed jobs with hot bonuses, near-miss graces and streaks.</p></div>
-          <div class="tool"><h4>Daily rewards</h4><p>Escalating bonuses with streak protection and milestone moments.</p></div>
-          <div class="tool"><h4>Achievements</h4><p>Earn badges, unlock titles, show off your mastery.</p></div>
-          <div class="tool"><h4>Offline progression</h4><p>Time-based activities keep running — return to real results.</p></div>
-          <div class="tool"><h4>Game Center</h4><p>Compete on lifetime earnings leaderboards.</p></div>
-        </div>
-      </section>
-
-      <!-- WHY -->
-      <section class="section">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Why You'll Love It</p>
-            <h2 class="section-title">Strategy with real agency.</h2>
+          <div class="ruled-index">
+            <div class="ruled-index__item">
+              <h3>Mining</h3>
+              <p>Run rigs that generate on-chain returns while balancing ongoing electricity costs.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Research &amp; skills</h3>
+              <p>Unlock exploits, networking, cryptography, and social engineering branches.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Hardware</h3>
+              <p>Upgrade CPU, GPU, RAM, storage, network, and cooling to tune throughput.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Contracts</h3>
+              <p>Time-boxed jobs with hot bonuses, near-miss graces, and streak multipliers.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Daily rewards</h3>
+              <p>Escalating check-in bonuses with streak protection and milestone moments.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Achievements</h3>
+              <p>Earn badges and unlock titles as your operation scales.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Offline progression</h3>
+              <p>Time-based activities keep running while you’re away—return to real results.</p>
+            </div>
+            <div class="ruled-index__item">
+              <h3>Game Center</h3>
+              <p>Compete on lifetime earnings leaderboards with fair, no-paywall progression.</p>
+            </div>
           </div>
-        </div>
-        <div class="why">
-          <div class="card"><p><strong>Interlocking depth</strong>Heat, equipment, research, market, botnets and mining all feed each other.</p></div>
-          <div class="card"><p><strong>Real choices</strong>Abort risky hacks, pick targets, hedge with mining, or lie low to cool Heat.</p></div>
-          <div class="card"><p><strong>Fair monetization</strong>Optional boosts and quality-of-life — no paywalls for core play.</p></div>
-        </div>
 
-        <div class="notice">
-          <strong>Important:</strong> This is a strategy simulation. No real hacking activity is taught or enabled.
+          <p class="notice-line">
+            Important: HackerSim is a fictional strategy simulation. No real hacking activity is
+            taught or enabled.
+          </p>
         </div>
       </section>
     </main>
 
-    <div data-site-footer></div>
-
-    <script>
-      // One-shot title scramble
-      (function () {
-        const title = document.getElementById("title");
-        if (!title) return;
-        const original = title.textContent;
-        const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$*";
-        let frame = 0;
-        function scramble() {
-          const progress = Math.min(1, frame / 28);
-          let out = "";
-          for (let i = 0; i < original.length; i++) {
-            if (original[i] === " ") { out += " "; continue; }
-            out += Math.random() < progress ? original[i] : alphabet[Math.floor(Math.random() * alphabet.length)];
-          }
-          title.textContent = out;
-          frame++;
-          if (progress < 1) requestAnimationFrame(scramble);
-          else title.textContent = original;
-        }
-        setTimeout(scramble, 300);
-      })();
-
-      // Terminal boot feed (the one persistent effect)
-      (function () {
-        const feed = document.getElementById("cli-feed");
-        if (!feed) return;
-        const cursor = document.createElement("span");
-        cursor.textContent = "█";
-        feed.appendChild(cursor);
-        const lines = [
-          "[BOOT] Initialising rig…",
-          "[OK]   VPN tunnel established.",
-          "[INFO] Market feed synced — volatility: HIGH.",
-          "[HINT] Hack chain: Recon → Penetrate → Escalate → Extract → Cleanup.",
-          "[WARN] Heat rising. Recommend cooldown.",
-          "> HackerSim — coming soon."
-        ];
-        let li = 0, ci = 0;
-        function step() {
-          if (li >= lines.length) return;
-          const line = lines[li];
-          if (ci < line.length) {
-            cursor.insertAdjacentText("beforebegin", line[ci++]);
-            setTimeout(step, 20);
-          } else {
-            cursor.insertAdjacentHTML("beforebegin", "\n");
-            li++; ci = 0;
-            setTimeout(step, 360);
-          }
-        }
-        setTimeout(step, 450);
-      })();
-    </script>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/hackersim/privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

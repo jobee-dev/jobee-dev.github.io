@@ -1,125 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <link rel="icon" href="/favicon.ico" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Template Preview | Jobee Blog</title>
-    <meta
-      name="description"
-      content="Template preview for future Jobee blog posts."
-    />
-    <link rel="canonical" href="https://jobee.dev/blog/template.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://jobee.dev/blog/template.html" />
-    <meta property="og:title" content="Template Preview | Jobee Blog" />
-    <meta
-      property="og:description"
-      content="A preview of the article format prepared for future Jobee blog posts."
-    />
-    <meta property="og:image" content="https://og-screenshot.jobee-dev.workers.dev/blog/template" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Template Preview | Jobee Blog" />
-    <meta
-      name="twitter:description"
-      content="A preview of the article format prepared for future Jobee blog posts."
-    />
-    <meta name="twitter:image" content="https://og-screenshot.jobee-dev.workers.dev/blog/template" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <title>Post Title | Jobee Blog</title>
+    <meta name="description" content="Short summary of the post." />
+    <link rel="canonical" href="https://jobee.dev/blog/post-slug.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/assets/site-chrome.css" />
-    <link rel="stylesheet" href="/blog/blog.css" />
-    <script src="/assets/site-chrome.js" defer></script>
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
   </head>
-  <body data-site-page="blog-post">
-    <div data-site-header></div>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link is-active">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
 
-    <main class="article-page">
-      <a class="article-back" href="/blog/">Back to Blog</a>
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
 
-      <article class="article-shell">
-        <div class="article-shell__top">
-          <header class="article-hero">
-            <span class="article-kicker">Template Preview</span>
-            <h1 class="article-title">Your article title goes here.</h1>
-            <p class="article-dek">
-              This intro line is where the short, high-signal summary sits. It should
-              tell readers what the post is about before they commit to the full read.
+    <main>
+      <article>
+        <header class="page-hero page-hero--white">
+          <div class="wrap prose-wrap" style="margin-inline: 0;">
+            <p class="hero-meta">
+              <a href="/blog/" style="text-decoration: underline; text-underline-offset: 3px;">← Blog</a>
+              &nbsp;·&nbsp; Category
             </p>
+            <h1 class="page-hero__title">Post Title</h1>
+            <p class="page-hero__lead">One or two sentence summary of what this post covers.</p>
             <div class="article-meta">
-              <span>Category</span>
-              <span>March 13, 2026</span>
-              <span>5 min read</span>
+              <span>Date</span>
+              <span>Topic</span>
+              <span>X min read</span>
             </div>
-          </header>
-
-          <aside class="article-summary">
-            <div class="article-summary__label">Readout</div>
-            <h2 class="article-summary__title">What this post covers</h2>
-            <ul>
-              <li>Headline change or release</li>
-              <li>Main systems or features involved</li>
-              <li>Why it matters and what comes next</li>
-            </ul>
-          </aside>
-        </div>
-
-        <div class="article-prose">
-          <!-- Replace the title, metadata, and prose below when publishing a real post. -->
-          <p>
-            This template is ready for your first article. The typography, spacing,
-            shared navigation, and footer behavior are already in place, so the next
-            step is only content and a final permalink.
-          </p>
-
-          <h2>Open with a clear lead</h2>
-          <p>
-            The first few paragraphs should explain what changed, why it matters, or
-            what you learned. Keep the opening direct. Readers should know the value
-            of the post almost immediately.
-          </p>
-
-          <blockquote>
-            The layout is built to feel like a studio release channel: clear, sharp,
-            and structured enough to scale.
-          </blockquote>
-
-          <h2>Break the post into strong sections</h2>
-          <p>
-            Short sections work well here. They keep longer posts readable on mobile
-            and make release updates easier to scan. If a post has one especially
-            important point, give it its own heading and keep the paragraphing tight.
-          </p>
-
-          <div class="article-callout">
-            <strong>Optional Callout</strong>
-            Use this block for a note, a highlight, a launch date, a version number,
-            or any one detail that deserves extra emphasis.
           </div>
+        </header>
 
-          <h3>Useful structure for future posts</h3>
-          <ul>
-            <li>What changed</li>
-            <li>Why it matters</li>
-            <li>What is next</li>
-          </ul>
-
-          <hr class="article-divider" />
-
-          <p>
-            When you send the actual post, I can either replace this template with the
-            real article or create a new slugged page and wire it into the blog index.
-          </p>
-        </div>
+        <section class="band band--white" style="padding-top: 3.5rem;">
+          <div class="wrap">
+            <div class="prose-wrap prose">
+              <p>Opening paragraph.</p>
+              <h2>Section Heading</h2>
+              <p>Body copy.</p>
+              <div class="band-actions" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line-light);">
+                <a href="/blog/" class="link-arrow">← Back to all posts</a>
+              </div>
+            </div>
+          </div>
+        </section>
       </article>
     </main>
 
-    <div data-site-footer></div>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/dispatchcommander/privacy.html">Privacy Policies</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

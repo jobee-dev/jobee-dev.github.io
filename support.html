@@ -1,158 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.ico" />
 
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support — Jobee Developments Ltd</title>
-  <meta property="og:image" content="https://og-screenshot.jobee-dev.workers.dev/support" />
-  <meta name="twitter:image" content="https://og-screenshot.jobee-dev.workers.dev/support" />
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/assets/site-chrome.css" />
-  <script src="/assets/site-chrome.js" defer></script>
-  <!-- Google Fonts & Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #000;
-      --fg: #d1d5db;
-      --accent: #00ff55;
-      --accent-soft: rgba(0,255,85,0.12);
-      --panel-bg: rgba(255,255,255,0.04);
-    }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: "Inter", sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-    }
-    .code {
-      font-family: "IBM Plex Mono", monospace;
-    }
-    .glow {
-      color: var(--accent);
-      text-shadow: 0 0 8px var(--accent), 0 0 16px var(--accent);
-    }
-    .grid-overlay {
-      background-image:
-        linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
-        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-    }
-    .panel {
-      background: var(--panel-bg);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 0.75rem;
-      padding: 2rem;
-      max-width: 600px;
-      margin: 0 auto;
-      position: relative;
-      z-index: 10;
-    }
-    .panel .material-icons {
-      font-size: 3rem;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-    }
-    label span {
-      display: block;
-      font-family: "IBM Plex Mono", monospace;
-      margin-bottom: 0.25rem;
-      opacity: 0.8;
-      font-size: 0.875rem;
-    }
-    input, textarea {
-      width: 100%;
-      padding: 0.75rem;
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 0.5rem;
-      color: var(--fg);
-      font-size: 1rem;
-      margin-bottom: 1rem;
-      font-family: Inter, sans-serif;
-    }
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 4px var(--accent-soft);
-    }
-    .button {
-      display: inline-block;
-      width: 100%;
-      text-align: center;
-      padding: 0.75rem;
-      border: 2px solid var(--accent);
-      border-radius: 0.5rem;
-      font-family: "IBM Plex Mono", monospace;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
-      transition: background 0.3s;
-      margin-top: 0.5rem;
-    }
-    .button:hover {
-      background: var(--accent-soft);
-    }
-    a.underline {
-      color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
+    <title>Support &amp; Contact | Jobee Developments Ltd</title>
+    <meta
+      name="description"
+      content="Get support, report bugs, join the HackerSim waitlist, or contact Jobee Developments Ltd."
+    />
+    <link rel="canonical" href="https://jobee.dev/support.html" />
+    <meta property="og:image" content="https://og-screenshot.jobee-dev.workers.dev/support" />
+    <meta name="twitter:image" content="https://og-screenshot.jobee-dev.workers.dev/support" />
 
-    @media (max-width: 768px) {
-      .desktop-nav { display: none; }
-      .mobile-nav { display: block; }
-    }
-    @media (min-width: 769px) {
-      .desktop-nav { display: flex; }
-      .mobile-nav { display: none; }
-    }
-  </style>
-</head>
-<body data-site-page="support">
-  <!-- Grid background overlay -->
-  <div class="grid-overlay"></div>
-
-  <div data-site-header></div>
-
-  <div class="py-16 px-6 pt-32">
-    <h1 class="text-4xl sm:text-5xl font-extrabold glow text-center mb-8">Support & Contact</h1>
-    <div class="panel">
-      <div class="flex flex-col items-center mb-6">
-        <span class="material-icons">support_agent</span>
-        <p class="text-center mb-2">
-          Have questions, bug reports, or need assistance? Drop us a line below or email us directly at
-          <a href="mailto:support@jobee.dev" class="underline">support@jobee.dev</a>.
-        </p>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/support.html" class="site-nav__link is-active">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
       </div>
-      <form action="https://formspree.io/f/xanozegv" method="POST" class="space-y-4">
-        <label>
-          <span>Your Email</span>
-          <input type="email" name="_replyto" required placeholder="you@example.com" />
-        </label>
-        <label>
-          <span>Subject (please specify app)</span>
-          <input type="text" name="subject" required placeholder="Bug report, question…" />
-        </label>
-        <label>
-          <span>Message</span>
-          <textarea name="message" rows="5" required placeholder="Describe what's on your mind…"></textarea>
-        </label>
-        <!-- honeypot -->
-        <input type="text" name="_gotcha" style="display:none" />
-        <button type="submit" class="button">Send Message</button>
-      </form>
-    </div>
-  </div>
+    </header>
 
-  <div data-site-footer></div>
-</body>
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
+
+    <main>
+      <section class="page-hero page-hero--white">
+        <div class="wrap">
+          <p class="hero-meta">Jobee Developments Ltd · Support</p>
+          <h1 class="page-hero__title">Support &amp; Contact</h1>
+          <p class="page-hero__lead">
+            Questions, bug reports, beta testing, or press enquiries. Drop us a note below or email
+            <a
+              href="mailto:support@jobee.dev"
+              style="text-decoration: underline; text-underline-offset: 3px;"
+            >
+              support@jobee.dev
+            </a>
+            directly.
+          </p>
+        </div>
+      </section>
+
+      <section class="band band--white" style="padding-top: 3.5rem;">
+        <div class="wrap contact-grid">
+          <div>
+            <p class="kicker">Direct</p>
+            <h2 class="band-title" style="font-size: clamp(1.6rem, 3vw, 2.25rem);">
+              Write to the studio.
+            </h2>
+            <p class="band-copy">
+              Include the game title and your device if you’re reporting a bug so we can reproduce
+              and fix it quickly.
+            </p>
+            <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem;">
+              <a href="mailto:support@jobee.dev" class="link-arrow" style="width: fit-content;">
+                support@jobee.dev ↗
+              </a>
+            </div>
+          </div>
+
+          <form action="https://formspree.io/f/xanozegv" method="POST" class="form-stack">
+            <div class="field">
+              <label for="email">Your Email</label>
+              <input
+                id="email"
+                type="email"
+                name="_replyto"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject (please specify game)</label>
+              <input
+                id="subject"
+                type="text"
+                name="subject"
+                required
+                placeholder="Dispatch Commander — bug report"
+              />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+                placeholder="Tell us what’s on your mind…"
+              ></textarea>
+            </div>
+
+            <!-- honeypot -->
+            <input type="text" name="_gotcha" style="display: none" tabindex="-1" autocomplete="off" />
+
+            <div>
+              <button type="submit" class="btn-solid">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/dispatchcommander/privacy.html">Privacy Policies</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <link rel="icon" href="/favicon.ico" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+
     <title>Blog | Jobee Developments Ltd</title>
     <meta
       name="description"
       content="Studio notes, launch updates, and development writing from Jobee Developments Ltd."
     />
     <link rel="canonical" href="https://jobee.dev/blog/" />
+
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jobee.dev/blog/" />
     <meta property="og:title" content="Jobee Blog" />
@@ -25,115 +27,122 @@
       content="Studio reporting on releases, systems, and development decisions."
     />
     <meta name="twitter:image" content="https://og-screenshot.jobee-dev.workers.dev/blog" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/assets/site-chrome.css" />
-    <link rel="stylesheet" href="/blog/blog.css" />
-    <script src="/assets/site-chrome.js" defer></script>
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
   </head>
-  <body data-site-page="blog">
-    <div data-site-header></div>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link is-active">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
 
-    <main class="blog-page">
-      <section class="blog-hero">
-        <div class="blog-frame">
-          <div class="blog-frame__signal">Studio Feed Online</div>
-          <p class="eyebrow">Jobee Developments Blog</p>
-          <h1 class="blog-title">Release reports and studio updates.</h1>
-          <p class="blog-intro">
-            Major updates, launch notes, and deeper writeups from across the studio.
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
+
+    <main>
+      <section class="page-hero page-hero--white">
+        <div class="wrap">
+          <p class="hero-meta">Jobee Developments Ltd · Studio Blog</p>
+          <h1 class="page-hero__title">Release reports &amp;<br />engineering notes.</h1>
+          <p class="page-hero__lead">
+            Major updates, launch notes, and technical writeups from across the studio.
           </p>
-          <div class="blog-frame__rail">
-            <div class="blog-stat">
-              <span class="blog-stat__label">Latest</span>
-              <span class="blog-stat__value">AI Conversation System</span>
-            </div>
-            <div class="blog-stat">
-              <span class="blog-stat__label">Topic</span>
-              <span class="blog-stat__value">Engineering</span>
-            </div>
-            <div class="blog-stat">
-              <span class="blog-stat__label">Category</span>
-              <span class="blog-stat__value">Game Development</span>
-            </div>
-          </div>
         </div>
-
-        <aside class="blog-sidebar">
-          <div class="blog-panel">
-            <div class="blog-panel__meta">
-              <span>Latest Post</span>
-              <span>Engineering</span>
-            </div>
-            <h2>Letting AI Answer the Phone.</h2>
-            <p>
-              How a Cloudflare Worker, a streaming LLM, and some careful prompt design
-              turned broken dialogue trees into a conversation system that actually works.
-            </p>
-            <a href="/blog/letting-ai-answer-the-phone.html" class="blog-button">Read the article</a>
-          </div>
-        </aside>
       </section>
 
-      <section class="blog-section">
-        <div class="blog-section__header">
-          <div>
-            <p class="eyebrow">Engineering</p>
-            <h2 class="blog-section__title">Letting AI Answer the Phone</h2>
+      <section class="band band--white" style="padding-top: 2rem;">
+        <div class="wrap">
+          <div class="journal-list" style="border-top: 1px solid var(--line-light);">
+            <a href="/blog/letting-ai-answer-the-phone.html" class="journal-item">
+              <span class="journal-item__date">Mar 21, 2026</span>
+              <div>
+                <h2 class="journal-item__title">Letting AI Answer the Phone</h2>
+                <p class="journal-item__excerpt">
+                  Branching dialogue trees broke under real player behaviour. Here is how a
+                  Cloudflare Worker, a streaming LLM, and careful prompt design turned that into a
+                  conversation system that actually works.
+                </p>
+              </div>
+              <span class="journal-item__tag">Engineering</span>
+            </a>
+
+            <a
+              href="/blog/campaign-mode-is-out-starting-with-friday-night.html"
+              class="journal-item"
+            >
+              <span class="journal-item__date">Mar 13, 2026</span>
+              <div>
+                <h2 class="journal-item__title">
+                  Campaign Mode Is Out, Starting With Friday Night
+                </h2>
+                <p class="journal-item__excerpt">
+                  Dispatch Commander’s new Campaign Mode went live on iOS on March 11, 2026—starting
+                  with Friday Night, a three-mission arc across Manchester city centre built to make
+                  a shift feel like one connected night.
+                </p>
+              </div>
+              <span class="journal-item__tag">Release Notes</span>
+            </a>
           </div>
         </div>
-
-        <article class="blog-card blog-card--full">
-          <div class="blog-card__meta">
-            <span>Engineering</span>
-            <span>March 21, 2026</span>
-            <span>Game Development</span>
-          </div>
-          <p>
-            Branching dialogue trees broke under real player behaviour. Here is how a
-            Cloudflare Worker, a streaming LLM, and some careful prompt design turned
-            that into a conversation system that actually works.
-          </p>
-          <div class="blog-card__actions">
-            <a class="blog-button" href="/blog/letting-ai-answer-the-phone.html">Read full article</a>
-          </div>
-        </article>
-      </section>
-
-      <section class="blog-section">
-        <div class="blog-section__header">
-          <div>
-            <p class="eyebrow">Release Notes</p>
-            <h2 class="blog-section__title">Campaign Mode Is Out, Starting With Friday Night</h2>
-          </div>
-        </div>
-
-        <article class="blog-card blog-card--full">
-          <div class="blog-card__meta">
-            <span>Release Notes</span>
-            <span>March 13, 2026</span>
-            <span>Dispatch Commander</span>
-          </div>
-          <p>
-            Dispatch Commander's new Campaign Mode went live on iOS on March 11, 2026.
-            The launch starts with Friday Night, a three-mission arc set across
-            Manchester city centre, built to make a shift feel like a connected night
-            rather than an endless stream of unrelated incidents.
-          </p>
-          <div class="blog-card__actions">
-            <a class="blog-button" href="/blog/campaign-mode-is-out-starting-with-friday-night.html">Read full report</a>
-            <a class="blog-button--ghost" href="/dispatchcommander/index.html">View game page</a>
-          </div>
-        </article>
       </section>
     </main>
 
-    <div data-site-footer></div>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/dispatchcommander/privacy.html">Privacy Policies</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
