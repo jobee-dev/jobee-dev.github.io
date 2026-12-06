@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <title>Rebuilding Snowbound’s Town From Scratch Mid-Development | Jobee Blog</title>
+    <meta
+      name="description"
+      content="Why I scrapped Snowbound’s early shift prototype, rebuilt the town into connected streets with live drag-a-path steering, and overhauled the visuals."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://jobee.dev/blog/rebuilding-snowbounds-town-from-scratch.html"
+    />
+
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://jobee.dev/blog/rebuilding-snowbounds-town-from-scratch.html"
+    />
+    <meta property="og:title" content="Rebuilding Snowbound’s Town From Scratch Mid-Development" />
+    <meta
+      property="og:description"
+      content="A before-and-after look at rebuilding Snowbound around live drag-a-path clearing, snow spray, blizzards, and fairy-lit winter streets."
+    />
+    <meta property="og:image" content="https://jobee.dev/snowbound/images/hero-bg.jpg" />
+    <meta property="article:published_time" content="2026-11-24" />
+    <meta property="article:section" content="Devlog" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rebuilding Snowbound’s Town From Scratch Mid-Development" />
+    <meta
+      name="twitter:description"
+      content="A before-and-after look at rebuilding Snowbound around live drag-a-path clearing, snow spray, blizzards, and fairy-lit winter streets."
+    />
+    <meta name="twitter:image" content="https://jobee.dev/snowbound/images/hero-bg.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Rebuilding Snowbound’s Town From Scratch Mid-Development",
+        "description": "Why I scrapped Snowbound’s early shift prototype, rebuilt the town into connected streets with live drag-a-path steering, and overhauled the visuals.",
+        "image": "https://jobee.dev/snowbound/images/hero-bg.jpg",
+        "datePublished": "2026-11-24",
+        "dateModified": "2026-11-24",
+        "author": { "@type": "Organization", "name": "Jobee Developments Ltd" },
+        "publisher": { "@type": "Organization", "name": "Jobee Developments Ltd", "url": "https://jobee.dev" },
+        "mainEntityOfPage": "https://jobee.dev/blog/rebuilding-snowbounds-town-from-scratch.html"
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/website-analytics.css" />
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/website-analytics.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link is-active">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/last-orders/index.html">Last Orders</a>
+      <a href="/carflip/index.html">Car Flip Tycoon</a>
+      <a href="/snowbound/index.html">Snowbound</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
+
+    <main>
+      <article>
+        <header class="page-hero page-hero--white">
+          <div class="wrap prose-wrap" style="margin-inline: 0;">
+            <p class="hero-meta">
+              <a href="/blog/" style="text-decoration: underline; text-underline-offset: 3px;">← Blog</a>
+              &nbsp;·&nbsp; Devlog
+            </p>
+            <h1 class="page-hero__title">Rebuilding Snowbound’s Town From Scratch Mid-Development</h1>
+            <p class="page-hero__lead">
+              The first version of Snowbound worked on paper, but playing it on an actual phone
+              felt flat. Rebuilding the streets, the steering, and the snow itself changed the whole
+              game.
+            </p>
+            <div class="article-meta">
+              <span>November 24, 2026</span>
+              <span>Snowbound</span>
+              <span>5 min read</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="band band--white" style="padding-top: 3.5rem;">
+          <div class="wrap">
+            <div class="prose-wrap prose">
+              <p>
+                Midway through building <strong>Snowbound</strong> in Godot, I had a version that
+                passed all its checks and technically did everything the spec asked for—and yet I
+                did not really want to play it for more than two minutes.
+              </p>
+
+              <p>
+                The early map looked like a clean grey board game floating in pale blue space. You
+                drew a line, the little orange truck drove over it, and the grey tiles changed
+                colour. It was readable, sure, but it had none of the tactile satisfaction of
+                actually pushing heavy snow off a street.
+              </p>
+
+              <figure>
+                <div class="figure-pair">
+                  <img src="/blog/images/snowbound-before.png" alt="Early Snowbound pivot prototype with flat grey streets" loading="lazy" />
+                  <img src="/snowbound/images/clearing.png" alt="Rebuilt Snowbound with fairy-lit houses, snow spray, and live route line" loading="lazy" />
+                </div>
+                <figcaption>
+                  Before (left) vs. after (right): moving from flat placeholder slabs to connected
+                  winter streets, snow spray, fairy lights, and a much clearer HUD.
+                </figcaption>
+              </figure>
+
+              <h2>Narrower lanes, real windrows, and live steering</h2>
+              <p>
+                The structural fix started under the hood. I narrowed the streets into two proper
+                3-metre lanes with snow-covered walks beside them, removed the clunky slab seams,
+                and moved the cleared snow into actual windrows pushed to the kerb. Each pass clears
+                a 2.5-metre corridor in its own lane, so if you want both directions moving again,
+                you have to loop the block properly.
+              </p>
+
+              <p>
+                Steering also got much more responsive. Instead of committing to a static route and
+                waiting for the truck to finish, you can grab the plough mid-run to redraw its
+                future path, or pull the end of the glowing line to extend it while the truck is
+                still moving.
+              </p>
+
+              <h2>Blizzards, stuck buses, and a reason to hurry</h2>
+              <p>
+                Once the ploughing itself felt good, the next problem was pacing. Clearing quiet
+                streets forever is relaxing for a few minutes, then you need spikes of pressure.
+                Adding <strong>Blizzards</strong> (double coins while they last, heavier snowfall)
+                and urgent rescues—like a school bus stuck on Linden Crescent with a countdown
+                timer—gave runs a real beat without turning the game frantic.
+              </p>
+
+              <figure>
+                <div class="figure-pair">
+                  <img src="/snowbound/images/salt-warning.png" alt="Snowbound Blizzard event with 2x coins and school bus rescue" loading="lazy" />
+                  <img src="/snowbound/images/garage.png" alt="Snowbound plough customisation screen with Santa hat topper" loading="lazy" />
+                </div>
+                <figcaption>
+                  Left: a Blizzard kicking in while a school bus needs digging out. Right: the new
+                  Customise screen for paint, blades, lights, and toppers.
+                </figcaption>
+              </figure>
+
+              <h2>Making it feel like winter</h2>
+              <p>
+                The visual overhaul ended up being just as important as the road physics. Warm
+                fairy lights along the eaves, lit windows, pine trees dusted in snow, chunky snow
+                spray off the blade, and customisable toppers (yes, including a Santa hat) turned a
+                dry logistics prototype into somewhere you actually want to spend ten minutes on the
+                sofa.
+              </p>
+
+              <p>
+                Snowbound is still in playtesting on iPhone ahead of release. If you want to try a
+                TestFlight build before launch, drop a note on the
+                <a href="/support.html">support page</a>.
+              </p>
+
+              <div class="band-actions" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line-light);">
+                <a class="btn-solid" href="/snowbound/index.html">View Snowbound page</a>
+                <a class="link-arrow" href="/blog/">← Back to all posts</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+              <li><a href="/last-orders/index.html">Last Orders</a></li>
+              <li><a href="/carflip/index.html">Car Flip Tycoon</a></li>
+              <li><a href="/snowbound/index.html">Snowbound</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/snowbound/privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

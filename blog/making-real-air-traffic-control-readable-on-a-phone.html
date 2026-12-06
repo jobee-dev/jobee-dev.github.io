@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <title>Making Real Air Traffic Control Readable on a Phone Screen | Jobee Blog</title>
+    <meta
+      name="description"
+      content="How Tower Chief fits 1 NM surface radar, 6 NM approach scopes, wake separation, and a controller Career Mode onto a phone without turning into an arcade line-drawer."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://jobee.dev/blog/making-real-air-traffic-control-readable-on-a-phone.html"
+    />
+
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://jobee.dev/blog/making-real-air-traffic-control-readable-on-a-phone.html"
+    />
+    <meta property="og:title" content="Making Real Air Traffic Control Readable on a Phone Screen" />
+    <meta
+      property="og:description"
+      content="Designing authentic 1 NM surface and 6 NM approach radar scopes—and why physical posting letters beat generic level grids."
+    />
+    <meta property="og:image" content="https://jobee.dev/blog/images/towerchief-surf.png" />
+    <meta property="article:published_time" content="2026-10-19" />
+    <meta property="article:section" content="Design & UI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Making Real Air Traffic Control Readable on a Phone Screen" />
+    <meta
+      name="twitter:description"
+      content="Designing authentic 1 NM surface and 6 NM approach radar scopes—and why physical posting letters beat generic level grids."
+    />
+    <meta name="twitter:image" content="https://jobee.dev/blog/images/towerchief-surf.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Making Real Air Traffic Control Readable on a Phone Screen",
+        "description": "How Tower Chief fits 1 NM surface radar, 6 NM approach scopes, wake separation, and a controller Career Mode onto a phone without turning into an arcade line-drawer.",
+        "image": "https://jobee.dev/blog/images/towerchief-surf.png",
+        "datePublished": "2026-10-19",
+        "dateModified": "2026-10-19",
+        "author": { "@type": "Organization", "name": "Jobee Developments Ltd" },
+        "publisher": { "@type": "Organization", "name": "Jobee Developments Ltd", "url": "https://jobee.dev" },
+        "mainEntityOfPage": "https://jobee.dev/blog/making-real-air-traffic-control-readable-on-a-phone.html"
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/website-analytics.css" />
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/website-analytics.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link is-active">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/last-orders/index.html">Last Orders</a>
+      <a href="/carflip/index.html">Car Flip Tycoon</a>
+      <a href="/snowbound/index.html">Snowbound</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
+
+    <main>
+      <article>
+        <header class="page-hero page-hero--white">
+          <div class="wrap prose-wrap" style="margin-inline: 0;">
+            <p class="hero-meta">
+              <a href="/blog/" style="text-decoration: underline; text-underline-offset: 3px;">← Blog</a>
+              &nbsp;·&nbsp; Design &amp; UI
+            </p>
+            <h1 class="page-hero__title">Making Real Air Traffic Control Readable on a Phone Screen</h1>
+            <p class="page-hero__lead">
+              Most mobile ATC games fall back on dragging cartoon planes into runways with your
+              finger. Building Tower Chief meant solving a harder problem: keeping real radar,
+              clearances, and separation readable on a 6-inch display.
+            </p>
+            <div class="article-meta">
+              <span>October 19, 2026</span>
+              <span>Tower Chief</span>
+              <span>6 min read</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="band band--white" style="padding-top: 3.5rem;">
+          <div class="wrap">
+            <div class="prose-wrap prose">
+              <p>
+                Every time I have tried an air traffic control game on mobile, it ends up in one of
+                two camps. Either it is an arcade line-drawer where you drag little aeroplanes along
+                coloured paths, or it is a direct desktop port with forty tiny buttons you cannot
+                hit with a thumb.
+              </p>
+
+              <p>
+                With <strong>Tower Chief</strong>, I wanted authentic tower procedures—hold short,
+                line up and wait, wake turbulence timers, crossing runways, go-arounds—without
+                needing a 27-inch monitor to read what is going on.
+              </p>
+
+              <h2>Splitting Surface and Air instead of cramming both together</h2>
+              <p>
+                Real tower controllers do not stare at one cluttered map trying to read taxiway
+                letters and six-mile finals at the same zoom level. Splitting the scope cleanly into
+                a <strong>1 NM Surface display</strong> and a <strong>6 NM Air display</strong>
+                solved most of the readability problem overnight.
+              </p>
+
+              <figure>
+                <img src="/blog/images/towerchief-surf.png" alt="Tower Chief 1 NM Surface Radar showing Runway 09/27 and taxiing aircraft" loading="lazy" />
+                <figcaption>
+                  The 1 NM Surface scope at Harlow Field: amber ground tracks on Taxiway Alpha,
+                  green final approach crossing the threshold of Runway 27.
+                </figcaption>
+              </figure>
+
+              <p>
+                Colour coding does the rest of the heavy lifting. Ground traffic sits in warm amber
+                against dark slate runways; airborne arrivals and departures sit in phosphor green
+                with compact data blocks (callsign, altitude, groundspeed). Even at a glance, you
+                can separate what is rolling on tarmac from what is coming down the glideslope.
+              </p>
+
+              <figure>
+                <img src="/blog/images/towerchief-air.png" alt="Tower Chief 6 NM Air Radar showing final approach spacing" loading="lazy" />
+                <figcaption>
+                  The 6 NM Air scope: spacing arrivals on final before switching back to Surface to
+                  clear the hold-short queue.
+                </figcaption>
+              </figure>
+
+              <h2>Why Career Mode starts with a letter, not a level grid</h2>
+              <p>
+                A lot of simulation games drop you into a big list of airports on day one and expect
+                you to care. I wanted progression in Tower Chief to feel like an actual posting
+                history. You start at <strong>Harlow Field (QHF)</strong>—a single-runway regional
+                field where you learn taxi sequencing, wind shifts, and clean readbacks.
+              </p>
+
+              <p>
+                When you pass your checkride and earn your certification, you do not just tick off a
+                stage box. You open an envelope from <strong>Chief Dana Okafor</strong> posting you
+                to <strong>Kestrel Regional (QKR)</strong>—two runways that cross in the middle and
+                a nightly cargo heavy that forces you to respect wake separation.
+              </p>
+
+              <figure>
+                <img src="/blog/images/towerchief-letter.png" alt="Transfer letter from Chief Dana Okafor posting controller to Kestrel Regional" loading="lazy" />
+                <figcaption>
+                  Dana Okafor’s posting letter transferring you from Harlow Field to Kestrel
+                  Regional.
+                </figcaption>
+              </figure>
+
+              <p>
+                That small bit of paper-and-stamp friction does more for the mood of the game than
+                any tutorial pop-up ever could. It makes the step up from a quiet regional strip to
+                crossing runways feel earned.
+              </p>
+
+              <p>
+                Tower Chief is still in active development ahead of early TestFlight access. If you
+                want a shout when beta seats open, the waitlist is live at
+                <a href="https://towerchief.com/" target="_blank" rel="noopener">towerchief.com</a>.
+              </p>
+
+              <div class="band-actions" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line-light);">
+                <a class="btn-solid" href="https://towerchief.com/" target="_blank" rel="noopener">
+                  Visit towerchief.com ↗
+                </a>
+                <a class="link-arrow" href="/blog/">← Back to all posts</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+              <li><a href="/last-orders/index.html">Last Orders</a></li>
+              <li><a href="/carflip/index.html">Car Flip Tycoon</a></li>
+              <li><a href="/snowbound/index.html">Snowbound</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/dispatchcommander/privacy.html">Privacy Policies</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

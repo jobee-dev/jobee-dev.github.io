@@ -44,9 +44,33 @@
   </url>
   <url>
     <loc>https://jobee.dev/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jobee.dev/blog/rebuilding-snowbounds-town-from-scratch.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jobee.dev/blog/making-real-air-traffic-control-readable-on-a-phone.html</loc>
+    <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jobee.dev/blog/why-i-built-a-pub-sim-with-zero-ads.html</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jobee.dev/blog/designing-car-flip-tycoon-around-real-auction-risk.html</loc>
+    <lastmod>2026-05-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jobee.dev/blog/letting-ai-answer-the-phone.html</loc>

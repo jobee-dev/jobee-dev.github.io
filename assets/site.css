@@ -1316,3 +1316,40 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* Editorial figures inside blog prose */
+.prose figure {
+  margin: 2.25rem 0;
+}
+
+.prose figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line-light);
+  display: block;
+}
+
+.prose .figure-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.prose .figure-pair img {
+  border-radius: 14px;
+}
+
+.prose figcaption {
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--gray-500);
+}
+
+@media (max-width: 560px) {
+  .prose .figure-pair {
+    grid-template-columns: 1fr;
+  }
+}

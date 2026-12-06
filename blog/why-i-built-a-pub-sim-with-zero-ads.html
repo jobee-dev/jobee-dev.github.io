@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <title>Why I Built a Pub Sim With Zero Ads (and Free Co-Op Guests) | Jobee Blog</title>
+    <meta
+      name="description"
+      content="Building Last Orders as a contemporary British local instead of a fantasy idle clicker—with active evening service, 2-player Game Center co-op, and zero ads."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://jobee.dev/blog/why-i-built-a-pub-sim-with-zero-ads.html"
+    />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://jobee.dev/blog/why-i-built-a-pub-sim-with-zero-ads.html" />
+    <meta property="og:title" content="Why I Built a Pub Sim With Zero Ads (and Free Co-Op Guests)" />
+    <meta
+      property="og:description"
+      content="Why Last Orders skipped ad banners and idle timers in favour of hands-on evening service and a single Full Licence."
+    />
+    <meta property="og:image" content="https://jobee.dev/last-orders/images/packed-service.png" />
+    <meta property="article:published_time" content="2026-08-14" />
+    <meta property="article:section" content="Design & Release" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Why I Built a Pub Sim With Zero Ads (and Free Co-Op Guests)" />
+    <meta
+      name="twitter:description"
+      content="Why Last Orders skipped ad banners and idle timers in favour of hands-on evening service and a single Full Licence."
+    />
+    <meta name="twitter:image" content="https://jobee.dev/last-orders/images/packed-service.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Why I Built a Pub Sim With Zero Ads (and Free Co-Op Guests)",
+        "description": "Building Last Orders as a contemporary British local instead of a fantasy idle clicker—with active evening service, 2-player Game Center co-op, and zero ads.",
+        "image": "https://jobee.dev/last-orders/images/packed-service.png",
+        "datePublished": "2026-08-14",
+        "dateModified": "2026-08-14",
+        "author": { "@type": "Organization", "name": "Jobee Developments Ltd" },
+        "publisher": { "@type": "Organization", "name": "Jobee Developments Ltd", "url": "https://jobee.dev" },
+        "mainEntityOfPage": "https://jobee.dev/blog/why-i-built-a-pub-sim-with-zero-ads.html"
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/website-analytics.css" />
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/website-analytics.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link">Games</a>
+          <a href="/blog/" class="site-nav__link is-active">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/last-orders/index.html">Last Orders</a>
+      <a href="/carflip/index.html">Car Flip Tycoon</a>
+      <a href="/snowbound/index.html">Snowbound</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
+
+    <main>
+      <article>
+        <header class="page-hero page-hero--white">
+          <div class="wrap prose-wrap" style="margin-inline: 0;">
+            <p class="hero-meta">
+              <a href="/blog/" style="text-decoration: underline; text-underline-offset: 3px;">← Blog</a>
+              &nbsp;·&nbsp; Design &amp; Release
+            </p>
+            <h1 class="page-hero__title">Why I Built a Pub Sim With Zero Ads (and Free Co-Op Guests)</h1>
+            <p class="page-hero__lead">
+              If you search the App Store for a pub game, almost everything is a medieval tavern
+              idle clicker buried under rewarded video ads. Last Orders was built to be the opposite.
+            </p>
+            <div class="article-meta">
+              <span>August 14, 2026</span>
+              <span>Last Orders</span>
+              <span>5 min read</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="band band--white" style="padding-top: 3.5rem;">
+          <div class="wrap">
+            <div class="prose-wrap prose">
+              <p>
+                I wanted a cosy pub management game on my phone. Not a fantasy tavern where you
+                recruit level-40 dwarves to mine ale, and not an idle bar where you watch a 30-second
+                ad every two minutes to double your tips. Just a proper British local: sticky red
+                carpet, a dartboard in the corner, regulars with names, and a Friday night rush you
+                actually have to run.
+              </p>
+
+              <p>
+                That turned into <strong>Last Orders</strong>.
+              </p>
+
+              <figure>
+                <img src="/last-orders/images/packed-service.png" alt="Last Orders packed Friday evening pub service" loading="lazy" />
+                <figcaption>
+                  Friday evening service: orders stacking at the bar, glasses waiting on tables,
+                  and Callum throwing darts in the corner.
+                </figcaption>
+              </figure>
+
+              <h2>Morning prep vs. evening rush</h2>
+              <p>
+                The rhythm that made the game click was splitting every day into two halves. In the
+                morning, the pub is quiet. You look at your committed costs, order stock, set your
+                pint prices against the local going rate, and decide whether to invest in staff or
+                decor. Charge too much and the regulars grumble; charge too little and a packed room
+                still barely breaks even.
+              </p>
+
+              <p>
+                Once you open the doors, the spreadsheet disappears. Now you are pulling pints,
+                keeping the queue moving, and clearing empty glasses before tables clog up. Giving
+                players both halves—calm planning followed by hands-on service—meant the game never
+                felt like a passive screensaver.
+              </p>
+
+              <figure>
+                <img src="/last-orders/images/snowed-inn.png" alt="Last Orders Snowed Inn alpine fireside pub" loading="lazy" />
+                <figcaption>
+                  Snowed Inn—one of the four venues, each with its own layout, regulars, and
+                  atmosphere.
+                </figcaption>
+              </figure>
+
+              <h2>Why zero ads mattered more than ad revenue</h2>
+              <p>
+                Nothing kills the mood of a cosy game faster than a loud full-screen video ad
+                interrupting closing time. So Last Orders ships with zero third-party ad SDKs, zero
+                tracking, and zero pop-up prompts between nights.
+              </p>
+
+              <p>
+                Instead, the business model is straightforward: you get seven uncapped nights to get
+                a proper feel for the pub, and after that up to five nights per rolling 24 hours for
+                free. If you want unlimited nights, all four pubs, and the ability to host co-op,
+                there is a single one-time <strong>Full Licence</strong> purchase. No subscriptions,
+                no gem packs.
+              </p>
+
+              <h2>Making co-op guests free</h2>
+              <p>
+                Adding 2-player co-op over Apple Game Center was one of the most fun parts of
+                building Last Orders. Running a busy bar when one person is working the taps and the
+                other is collecting glasses and keeping tables clear feels completely different from
+                solo play.
+              </p>
+
+              <p>
+                The rule I insisted on early was that <strong>joining a friend’s pub had to be
+                free</strong>. If only one of you owns the Full Licence, you can host a shift and
+                invite a mate who just downloaded the app two minutes ago. Asking both people to pay
+                before they have even tried a single co-op night together is the fastest way to make
+                sure nobody ever uses the feature.
+              </p>
+
+              <p>
+                Last Orders is out now on iOS. If you give it a go—solo or with someone else behind
+                the bar—let me know how your first Friday night holds up.
+              </p>
+
+              <div class="band-actions" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line-light);">
+                <a
+                  class="btn-solid"
+                  href="https://apps.apple.com/gb/app/last-orders-cosy-pub-sim/id6784767456"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Download Last Orders ↗
+                </a>
+                <a class="link-arrow" href="/last-orders/index.html">View game page →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+              <li><a href="/last-orders/index.html">Last Orders</a></li>
+              <li><a href="/carflip/index.html">Car Flip Tycoon</a></li>
+              <li><a href="/snowbound/index.html">Snowbound</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/last-orders/privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
