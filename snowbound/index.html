@@ -1,39 +1,272 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Satisfying snow clearing. Snowbound is a cosy snow-ploughing game for iPhone.">
-  <title>Snowbound – Winter Plough | Jobee Developments Ltd</title>
-  <link rel="icon" href="/favicon.ico">
-  <style>
-    :root { color-scheme: dark; }
-    body { margin: 0; background: #0b1427; color: #e4ecfa; font: 1.1rem/1.65 Inter, system-ui, sans-serif; }
-    main { max-width: 45rem; margin: auto; padding: clamp(2rem, 8vw, 6rem) 1.25rem 4rem; }
-    h1 { color: #f8fbff; font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1.04; letter-spacing: -.035em; margin: 1.5rem 0 .75rem; }
-    .subtitle { color: #a4d7ff; font-size: 1.3rem; font-weight: 600; }
-    a { color: #a4d7ff; text-underline-offset: .18em; }
-    a:focus-visible { outline: 2px solid #a4d7ff; outline-offset: 3px; }
-    footer { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #36465d; }
-    footer nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
-  </style>
-</head>
-<body>
-<main>
-  <header>
-    <a href="/">Jobee Developments Ltd</a>
-    <h1>Snowbound – Winter Plough</h1>
-    <p class="subtitle">Satisfying snow clearing</p>
-  </header>
-  <p>The snow came down overnight and the whole town is waiting for you.</p>
-  <p>Snowbound is a cosy, oddly satisfying snow-ploughing game. Your plough drives itself, so just tap an arrow to choose your turn. Watch a deep, clean cut open behind your blade. Every street you clear lights up, and the town wakes up around you.</p>
-  <p>Coming to iPhone.</p>
-  <footer>
-    <nav aria-label="Snowbound information">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy policy</a>
-    </nav>
-  </footer>
-</main>
-</body>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <title>Snowbound | Winter Snowplough Strategy Game for iOS | Jobee Developments Ltd</title>
+    <meta
+      name="description"
+      content="Snowbound is a tactile portrait snowplough strategy game for iOS. Draw live clearing routes through snowed-in districts, manage fuel and salt, keep civilian traffic moving, and upgrade your fleet. Coming soon."
+    />
+    <meta
+      name="keywords"
+      content="Snowbound, snowplough game, winter strategy game, iOS indie game, route clearing game, Jobee Developments"
+    />
+    <link rel="canonical" href="https://jobee.dev/snowbound/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jobee.dev/snowbound/" />
+    <meta property="og:title" content="Snowbound | Winter Snowplough Strategy Game" />
+    <meta
+      property="og:description"
+      content="Draw live clearing routes through snowed-in districts, manage fuel and salt, and keep the town moving. Coming soon to iOS."
+    />
+    <meta property="og:image" content="https://jobee.dev/snowbound/images/hero-bg.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@jobee_dev" />
+    <meta name="twitter:title" content="Snowbound | Winter Snowplough Strategy Game" />
+    <meta
+      name="twitter:description"
+      content="A tactile portrait snowplough strategy game built for iPhone. Coming soon to iOS."
+    />
+    <meta name="twitter:image" content="https://jobee.dev/snowbound/images/hero-bg.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Snowbound",
+        "operatingSystem": "iOS",
+        "applicationCategory": "GameApplication",
+        "genre": "Strategy",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Jobee Developments Ltd",
+          "url": "https://jobee.dev"
+        },
+        "description": "A tactile portrait snowplough strategy game for iOS. Draw live clearing paths through connected winter streets, manage fuel and salt, and keep civilian traffic flowing."
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a href="/" class="site-nav__brand">Jobee</a>
+        <nav class="site-nav__links" aria-label="Primary">
+          <a href="/#games" class="site-nav__link is-active">Games</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/support.html" class="site-nav__link">Support</a>
+        </nav>
+        <button class="site-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="site-nav__mobile" data-nav-drawer>
+      <a href="/">Home</a>
+      <a href="/dispatchcommander/index.html">Dispatch Commander</a>
+      <a href="/colormerge/index.html">Colour Merge</a>
+      <a href="/hackersim/index.html">HackerSim</a>
+      <a href="/last-orders/index.html">Last Orders</a>
+      <a href="/carflip/index.html">Car Flip Tycoon</a>
+      <a href="/snowbound/index.html">Snowbound</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </div>
+
+    <main>
+      <!-- Hero Band (Pure Black + Isometric Orange Snowplough Render Backdrop) -->
+      <section class="page-hero page-hero--black">
+        <div class="hero-slide__bg" aria-hidden="true">
+          <img src="/snowbound/images/hero-bg.jpg" alt="" />
+        </div>
+        <div class="wrap page-hero--split" style="position: relative; z-index: 1;">
+          <div>
+            <p class="hero-meta">Winter Strategy · Coming Soon to iOS</p>
+            <h1 class="page-hero__title">Snowbound</h1>
+            <p class="page-hero__lead">
+              Draw live clearing routes through snowed-in town streets, push snow windrows to the
+              kerb, manage fuel and salt, and keep civilian journeys moving before gridlock sets in.
+            </p>
+            <div class="hero-actions">
+              <a href="/support.html" class="btn-solid">Request TestFlight Access</a>
+              <a href="/#games" class="btn-outline">All Studio Games</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="device-shot">
+              <img
+                src="images/clearing.png"
+                alt="Snowbound drag-a-path snowplough clearing route on iPhone"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Mechanics Band (Pure White) -->
+      <section class="band band--white">
+        <div class="wrap">
+          <p class="kicker">In Development</p>
+          <h2 class="band-title" style="max-width: 19ch;">Draw from the plough. Keep the town alive.</h2>
+          <p class="band-copy">
+            Built for one-handed portrait play on iPhone. Every pass clears a single lane, shifts
+            snow to the edge, and buys time against falling snow before traffic stalls.
+          </p>
+
+          <div class="pillars">
+            <div>
+              <p class="pillar__num">01 · Routing</p>
+              <h3 class="pillar__title">Live drag-a-path steering</h3>
+              <p class="pillar__copy">
+                Touch the plough and sketch along connected streets. Extend routes on the fly,
+                loop blocks to clear both lanes, and reroute before snow closes a junction.
+              </p>
+            </div>
+            <div>
+              <p class="pillar__num">02 · Logistics</p>
+              <h3 class="pillar__title">Fuel, salt, and real snow work</h3>
+              <p class="pillar__copy">
+                Fuel burns with distance and snow depth. Plan passes back through the depot or
+                owned fuel stops, and trigger salt runs to hold off gridlock.
+              </p>
+            </div>
+            <div>
+              <p class="pillar__num">03 · Progression</p>
+              <h3 class="pillar__title">Three districts &amp; fleet upgrades</h3>
+              <p class="pillar__copy">
+                Deliver civilian journeys to earn coins for engine speed, tank capacity, and plough
+                power—scaling from a Pickup in Old Village to a Municipal Plough across larger
+                harbour and industrial grids.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Screen Development Preview Band (Pure Black) -->
+      <section class="band band--black">
+        <div class="wrap">
+          <p class="kicker">Work in Progress</p>
+          <h2 class="band-title">Early iPhone captures.</h2>
+          <p class="band-copy">
+            Captured directly from active development builds on iPhone—subject to polish before
+            launch.
+          </p>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/route.png" alt="Snowbound Old Village harbour street network" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Harbour village</span>
+                <span class="gallery-item__tag">District</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/clearing.png" alt="Snowbound live snow clearing route" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Route clearing</span>
+                <span class="gallery-item__tag">Controls</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/salt-warning.png" alt="Snowbound gridlock and salt spreading" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">Salt &amp; gridlock</span>
+                <span class="gallery-item__tag">Pressure</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="device-shot">
+                <img src="images/garage.png" alt="Snowbound Garage vehicle and upgrade progression" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-item__label">The Garage</span>
+                <span class="gallery-item__tag">Upgrades</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Coming Soon CTA Band (Off-White) -->
+      <section class="band band--offwhite">
+        <div class="wrap manifesto">
+          <h2 class="manifesto__lead">Coming soon to iOS.</h2>
+          <div>
+            <p class="manifesto__copy">
+              Snowbound is currently in active playtesting on iPhone. Drop us a note on the support
+              page if you’d like an early TestFlight invite.
+            </p>
+            <div class="band-actions" style="margin-top: 1.5rem;">
+              <a
+                href="/support.html"
+                class="btn-solid"
+                style="background: var(--black); color: var(--white);"
+              >
+                Request TestFlight →
+              </a>
+              <a href="/blog/" class="link-arrow">Studio blog →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">Jobee Developments Ltd</div>
+            <p class="footer-note">
+              Independent mobile games studio building strategy, simulation, and puzzle titles for
+              iOS and Android.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Games</h3>
+            <ul class="footer-col__list">
+              <li><a href="/dispatchcommander/index.html">Dispatch Commander</a></li>
+              <li><a href="/colormerge/index.html">Colour Merge</a></li>
+              <li><a href="/hackersim/index.html">HackerSim</a></li>
+              <li><a href="/last-orders/index.html">Last Orders</a></li>
+              <li><a href="/carflip/index.html">Car Flip Tycoon</a></li>
+              <li><a href="/snowbound/index.html">Snowbound</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__title">Studio</h3>
+            <ul class="footer-col__list">
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/support.html">Support &amp; Contact</a></li>
+              <li><a href="/dispatchcommander/privacy.html">Privacy Policies</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Jobee Developments Ltd. All rights reserved.</span>
+          <span>jobee.dev</span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
